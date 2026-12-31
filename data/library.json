@@ -1,0 +1,1655 @@
+{
+ "groups": [
+  {
+   "id": "faith",
+   "t": [
+    "Belief",
+    "La fede",
+    "العقيدة"
+   ]
+  },
+  {
+   "id": "pillars",
+   "t": [
+    "The five pillars",
+    "I cinque pilastri",
+    "أركان الإسلام"
+   ]
+  },
+  {
+   "id": "guide",
+   "t": [
+    "Quran and Prophets",
+    "Corano e Profeti",
+    "القرآن والأنبياء"
+   ]
+  },
+  {
+   "id": "life",
+   "t": [
+    "Living Islam",
+    "Vivere l’Islam",
+    "حياة المسلم"
+   ]
+  },
+  {
+   "id": "heart",
+   "t": [
+    "The heart",
+    "Il cuore",
+    "أعمال القلوب"
+   ]
+  },
+  {
+   "id": "days",
+   "t": [
+    "Special days",
+    "Giorni speciali",
+    "أيام مباركة"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "allah",
+   "g": "faith",
+   "t": [
+    "Who is Allah?",
+    "Chi è Allah?",
+    "من هو الله؟"
+   ],
+   "v": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4",
+    "2:255",
+    "42:11"
+   ],
+   "h": [],
+   "en": [
+    "Allah is the Arabic word for God: the One who created everything, who has no partner, no child and no equal. Belief in His oneness is called tawhid, and it is the heart of Islam.",
+    "Muslims know Allah through what He says about Himself. He is merciful and just, He hears and sees everything, and nothing resembles Him. He is close to whoever calls on Him, with no need for anyone in between."
+   ],
+   "it": [
+    "Allah è la parola araba per Dio: Colui che ha creato ogni cosa, senza soci, senza figli e senza eguali. Credere nella Sua unicità si chiama tawhid ed è il cuore dell’Islam.",
+    "I musulmani conoscono Allah attraverso ciò che Egli dice di Sé. È misericordioso e giusto, ode e vede ogni cosa, e nulla Gli somiglia. È vicino a chi Lo invoca, senza bisogno di intermediari."
+   ],
+   "ar": [
+    "الله هو الخالق الواحد الأحد، لا شريك له ولا ولد ولا مثيل. والإيمان بوحدانيته هو التوحيد، وهو أساس الإسلام.",
+    "نعرف الله بما أخبر به عن نفسه: هو الرحمن الرحيم، العدل، السميع البصير، ليس كمثله شيء. وهو قريب ممن دعاه بلا واسطة."
+   ]
+  },
+  {
+   "id": "names",
+   "g": "faith",
+   "t": [
+    "The beautiful names",
+    "I nomi più belli",
+    "الأسماء الحسنى"
+   ],
+   "v": [
+    "7:180",
+    "59:22",
+    "59:23",
+    "59:24"
+   ],
+   "h": [],
+   "en": [
+    "Allah teaches us to call on Him by His beautiful names. Each name tells us something about Him, and many Muslims choose the name that fits what they are asking for.",
+    "- Ar-Rahman, the Most Merciful: His mercy reaches all creation",
+    "- Al-Ghaffar, the One who forgives again and again",
+    "- Ar-Razzaq, the Provider",
+    "- Al-Wadud, the Loving",
+    "- As-Salam, the Source of peace",
+    "- An-Nur, the Light"
+   ],
+   "it": [
+    "Allah ci insegna a invocarLo con i Suoi nomi più belli. Ogni nome ci dice qualcosa di Lui, e molti musulmani scelgono il nome adatto a ciò che chiedono.",
+    "- Ar-Rahman, il Sommamente Misericordioso: la Sua misericordia raggiunge tutto il creato",
+    "- Al-Ghaffar, Colui che perdona sempre di nuovo",
+    "- Ar-Razzaq, Colui che provvede",
+    "- Al-Wadud, l’Amorevole",
+    "- As-Salam, la Fonte della pace",
+    "- An-Nur, la Luce"
+   ],
+   "ar": [
+    "أمرنا الله أن ندعوه بأسمائه الحسنى. وكل اسم يعرّفنا به، ومن أدب الدعاء أن يختار الداعي الاسم المناسب لحاجته.",
+    "- الرحمن: وسعت رحمته الخلق كلهم",
+    "- الغفار: يغفر الذنوب مرة بعد مرة",
+    "- الرزاق: يرزق جميع خلقه",
+    "- الودود: يحب عباده الصالحين ويحبونه",
+    "- السلام: السالم من كل نقص، ومنه السلام",
+    "- النور: نور السماوات والأرض"
+   ]
+  },
+  {
+   "id": "six",
+   "g": "faith",
+   "t": [
+    "The six beliefs",
+    "I sei pilastri della fede",
+    "أركان الإيمان"
+   ],
+   "v": [
+    "2:285",
+    "4:136",
+    "54:49"
+   ],
+   "h": [
+    2
+   ],
+   "en": [
+    "When the angel Jibril asked the Prophet ﷺ about faith, he named six things to believe in:",
+    "- Allah, the One God",
+    "- His angels, created to obey Him",
+    "- His books, including the Torah, the Psalms, the Gospel and the Quran",
+    "- His messengers, from Adam to Muhammad, peace be upon them all",
+    "- The Last Day, when everyone is raised and judged",
+    "- The divine decree: Allah knows and wills all that happens, and we remain responsible for our choices"
+   ],
+   "it": [
+    "Quando l’angelo Jibril chiese al Profeta ﷺ della fede, egli nominò sei cose in cui credere:",
+    "- Allah, l’Unico Dio",
+    "- i Suoi angeli, creati per obbedirGli",
+    "- i Suoi libri, tra cui la Torah, i Salmi, il Vangelo e il Corano",
+    "- i Suoi messaggeri, da Adamo a Muhammad, pace su tutti loro",
+    "- l’Ultimo Giorno, quando tutti saranno risuscitati e giudicati",
+    "- il decreto divino: Allah conosce e vuole tutto ciò che accade, e noi restiamo responsabili delle nostre scelte"
+   ],
+   "ar": [
+    "سأل جبريل عليه السلام النبي ﷺ عن الإيمان، فذكر ستة أركان:",
+    "- الإيمان بالله الواحد",
+    "- الإيمان بملائكته",
+    "- الإيمان بكتبه، ومنها التوراة والزبور والإنجيل والقرآن",
+    "- الإيمان برسله، من آدم إلى محمد عليهم الصلاة والسلام",
+    "- الإيمان باليوم الآخر",
+    "- الإيمان بالقدر خيره وشره، مع مسؤولية الإنسان عن اختياره"
+   ]
+  },
+  {
+   "id": "hereafter",
+   "g": "faith",
+   "t": [
+    "Death and the life to come",
+    "La morte e l’Aldilà",
+    "الموت والآخرة"
+   ],
+   "v": [
+    "3:185",
+    "99:7",
+    "99:8",
+    "39:73"
+   ],
+   "h": [
+    40
+   ],
+   "en": [
+    "Islam teaches that death is a passage, not an end. Every person will be raised, will see what they did, and will be judged with complete justice. No one is wronged, even by the weight of an atom.",
+    "Those whom Allah admits to Paradise enter it by His mercy. Remembering this is meant to give life direction: to repair what we can today, and to hope in Allah while we take our deeds seriously."
+   ],
+   "it": [
+    "L’Islam insegna che la morte è un passaggio, non una fine. Ogni persona sarà risuscitata, vedrà ciò che ha fatto e sarà giudicata con piena giustizia. Nessuno subirà un torto, neppure del peso di un atomo.",
+    "Chi entra in Paradiso vi entra per la misericordia di Allah. Ricordarlo serve a dare una direzione alla vita: rimediare oggi a ciò che possiamo e sperare in Allah prendendo sul serio le nostre azioni."
+   ],
+   "ar": [
+    "الموت في الإسلام انتقال لا نهاية. يُبعث الناس جميعًا ويرون أعمالهم، ويُحاسبون بعدل تام لا يُظلم فيه أحد مثقال ذرة.",
+    "ودخول الجنة برحمة الله. وتذكّر الآخرة يعين على إصلاح العمل اليوم، والجمع بين الخوف والرجاء."
+   ]
+  },
+  {
+   "id": "shahada",
+   "g": "pillars",
+   "t": [
+    "The testimony of faith",
+    "La testimonianza di fede",
+    "الشهادتان"
+   ],
+   "v": [
+    "3:18",
+    "48:29"
+   ],
+   "h": [
+    3
+   ],
+   "en": [
+    "The shahada is the first pillar: “I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.”",
+    "In Arabic: ash-hadu an la ilaha illa Allah, wa ash-hadu anna Muhammadan rasul Allah.",
+    "A person becomes Muslim by saying it sincerely and understanding what it means: to worship Allah alone, and to follow the guidance the Prophet ﷺ brought. A mosque can help with the first steps."
+   ],
+   "it": [
+    "La shahada è il primo pilastro: “Testimonio che non c’è dio all’infuori di Allah e testimonio che Muhammad è il Messaggero di Allah”.",
+    "In arabo: ash-hadu an la ilaha illa Allah, wa ash-hadu anna Muhammadan rasul Allah.",
+    "Si diventa musulmani pronunciandola con sincerità e comprendendone il significato: adorare solo Allah e seguire la guida portata dal Profeta ﷺ. Una moschea può aiutare nei primi passi."
+   ],
+   "ar": [
+    "الشهادتان هما الركن الأول: أشهد أن لا إله إلا الله، وأشهد أن محمدًا رسول الله.",
+    "يدخل الإنسان في الإسلام بالنطق بهما صادقًا مدركًا لمعناهما: إفراد الله بالعبادة، واتباع هدي النبي ﷺ. ويمكن للمسجد القريب أن يعينه على خطواته الأولى."
+   ]
+  },
+  {
+   "id": "salah",
+   "g": "pillars",
+   "t": [
+    "The five prayers",
+    "Le cinque preghiere",
+    "الصلوات الخمس"
+   ],
+   "v": [
+    "4:103",
+    "29:45",
+    "2:238"
+   ],
+   "h": [
+    22
+   ],
+   "en": [
+    "Prayer is the second pillar and the daily meeting with Allah. The five prayers are obligatory for every adult Muslim, with concessions for the sick and the traveller. The obligatory units (rak‘at) are:",
+    "- Fajr: 2, between dawn and sunrise",
+    "- Dhuhr: 4, after midday",
+    "- Asr: 4, in the afternoon",
+    "- Maghrib: 3, just after sunset",
+    "- Isha: 4, at night",
+    "On Friday the congregational prayer, with its sermon and 2 rak‘at, takes the place of Dhuhr. It is obligatory for men who are able to attend; women may attend, or pray Dhuhr as usual."
+   ],
+   "it": [
+    "La preghiera è il secondo pilastro e l’incontro quotidiano con Allah. Le cinque preghiere sono obbligatorie per ogni musulmano adulto, con facilitazioni per i malati e i viaggiatori. Le unità obbligatorie (rak‘at) sono:",
+    "- Fajr: 2, tra l’alba e il sorgere del sole",
+    "- Dhuhr: 4, dopo mezzogiorno",
+    "- Asr: 4, nel pomeriggio",
+    "- Maghrib: 3, subito dopo il tramonto",
+    "- Isha: 4, di notte",
+    "Il venerdì la preghiera in comune, con il sermone e 2 rak‘at, prende il posto di Dhuhr. È obbligatoria per gli uomini che possono parteciparvi; le donne possono partecipare o pregare Dhuhr come sempre."
+   ],
+   "ar": [
+    "الصلاة هي الركن الثاني، وهي صلة العبد اليومية بربه. وهي فرض على كل مسلم بالغ عاقل، مع رخص للمريض والمسافر. وعدد الركعات المفروضة:",
+    "- الفجر: ركعتان، من طلوع الفجر إلى شروق الشمس",
+    "- الظهر: ٤ ركعات، بعد الزوال",
+    "- العصر: ٤ ركعات",
+    "- المغرب: ٣ ركعات، بعد الغروب",
+    "- العشاء: ٤ ركعات",
+    "ويوم الجمعة تحل صلاة الجمعة، بخطبتها وركعتيها، محل الظهر. وهي واجبة على الرجال القادرين، وللمرأة أن تحضرها أو تصلي الظهر."
+   ]
+  },
+  {
+   "id": "wudu",
+   "g": "pillars",
+   "t": [
+    "How to make wudu",
+    "Come fare il wudu",
+    "كيفية الوضوء"
+   ],
+   "v": [
+    "5:6"
+   ],
+   "h": [
+    23
+   ],
+   "en": [
+    "Wudu is the washing that prepares you for prayer.",
+    "- Make the intention in your heart and say “Bismillah”",
+    "- Wash your hands three times",
+    "- Rinse your mouth, then your nose, three times",
+    "- Wash your whole face three times",
+    "- Wash your arms up to and including the elbows three times, right first",
+    "- Wipe your head with wet hands once, then your ears",
+    "- Wash your feet up to and including the ankles three times, right first",
+    "Washing once is enough where water is short. Using the toilet, passing wind and deep sleep break wudu; the schools differ on some other cases. If there is no water or it would harm you, there is tayammum, done with clean earth."
+   ],
+   "it": [
+    "Il wudu è l’abluzione che prepara alla preghiera.",
+    "- Formula l’intenzione nel cuore e di’ “Bismillah”",
+    "- Lava le mani tre volte",
+    "- Sciacqua la bocca e poi il naso, tre volte",
+    "- Lava tutto il viso tre volte",
+    "- Lava le braccia fino ai gomiti compresi, tre volte, prima il destro",
+    "- Passa le mani bagnate sulla testa una volta, poi sulle orecchie",
+    "- Lava i piedi fino alle caviglie comprese, tre volte, prima il destro",
+    "Se l’acqua è poca, basta lavare una volta. I bisogni fisiologici, i gas intestinali e il sonno profondo interrompono il wudu; su altri casi le scuole differiscono. Se l’acqua manca o ti farebbe male, c’è il tayammum, fatto con terra pulita."
+   ],
+   "ar": [
+    "الوضوء طهارة تسبق الصلاة.",
+    "- النية في القلب وقول: بسم الله",
+    "- غسل الكفين ثلاثًا",
+    "- المضمضة ثم الاستنشاق ثلاثًا",
+    "- غسل الوجه ثلاثًا",
+    "- غسل اليدين مع المرفقين ثلاثًا، بدءًا باليمنى",
+    "- مسح الرأس مرة ثم الأذنين",
+    "- غسل القدمين مع الكعبين ثلاثًا، بدءًا باليمنى",
+    "وتجزئ الغسلة الواحدة. وينقض الوضوء ما خرج من السبيلين والنوم العميق، وفي غير ذلك تفصيل بين المذاهب. ومن لم يجد ماء أو تضرر به تيمّم بصعيد طيب."
+   ]
+  },
+  {
+   "id": "pray",
+   "g": "pillars",
+   "t": [
+    "How to pray",
+    "Come si prega",
+    "كيفية الصلاة"
+   ],
+   "v": [
+    "20:14",
+    "2:149",
+    "1:1",
+    "1:2",
+    "1:3",
+    "1:4",
+    "1:5",
+    "1:6",
+    "1:7"
+   ],
+   "h": [],
+   "en": [
+    "Before you start: have wudu, wear clean clothes that cover the body, use a clean place, check that the time has begun, and face the Qibla. One rak‘ah goes like this:",
+    "- Stand, intend the prayer, raise your hands and say “Allahu akbar”",
+    "- Recite al-Fatihah, then another passage of the Quran in the first two rak‘at",
+    "- Bow (ruku): “Subhana Rabbiya al-‘Adhim”, three times",
+    "- Stand up again: “Sami‘a Allahu liman hamidah, Rabbana wa laka al-hamd”",
+    "- Prostrate (sujud): “Subhana Rabbiya al-A‘la”, three times",
+    "- Sit for a moment, then prostrate a second time",
+    "After the second rak‘ah, sit and recite the tashahhud. In the last sitting, add the prayer upon the Prophet ﷺ and end by saying “As-salamu ‘alaykum wa rahmatullah” to the right and to the left.",
+    "Small details, such as where to place the hands, differ between the schools. The best way to learn is to pray beside someone who knows."
+   ],
+   "it": [
+    "Prima di iniziare: abbi il wudu, indossa abiti puliti che coprano il corpo, scegli un luogo pulito, controlla che l’orario sia iniziato e rivolgiti verso la Qibla. Una rak‘ah si svolge così:",
+    "- In piedi, formula l’intenzione, alza le mani e di’ “Allahu akbar”",
+    "- Recita al-Fatihah, poi un altro passo del Corano nelle prime due rak‘at",
+    "- Inchìnati (ruku): “Subhana Rabbiya al-‘Adhim”, tre volte",
+    "- Torna in piedi: “Sami‘a Allahu liman hamidah, Rabbana wa laka al-hamd”",
+    "- Prosternati (sujud): “Subhana Rabbiya al-A‘la”, tre volte",
+    "- Siediti un momento, poi prosternati una seconda volta",
+    "Dopo la seconda rak‘ah, siediti e recita il tashahhud. Nell’ultima seduta aggiungi la preghiera sul Profeta ﷺ e concludi dicendo “As-salamu ‘alaykum wa rahmatullah” a destra e a sinistra.",
+    "Alcuni dettagli, come la posizione delle mani, variano tra le scuole. Il modo migliore per imparare è pregare accanto a chi sa farlo."
+   ],
+   "ar": [
+    "قبل الصلاة: كن على وضوء، والبس ثيابًا طاهرة ساترة، واختر مكانًا طاهرًا، وتأكد من دخول الوقت، واستقبل القبلة. وصفة الركعة:",
+    "- قم وانوِ الصلاة وارفع يديك وقل: الله أكبر",
+    "- اقرأ الفاتحة، ثم ما تيسر من القرآن في الركعتين الأوليين",
+    "- اركع وقل: سبحان ربي العظيم، ثلاثًا",
+    "- ارفع وقل: سمع الله لمن حمده، ربنا ولك الحمد",
+    "- اسجد وقل: سبحان ربي الأعلى، ثلاثًا",
+    "- اجلس بين السجدتين ثم اسجد الثانية",
+    "وبعد الركعة الثانية اجلس للتشهد. وفي الجلوس الأخير زد الصلاة على النبي ﷺ، ثم سلّم عن يمينك وعن يسارك: السلام عليكم ورحمة الله.",
+    "وتختلف المذاهب في بعض الهيئات كموضع اليدين. وأفضل طريقة للتعلم أن تصلي بجانب من يحسن الصلاة."
+   ]
+  },
+  {
+   "id": "zakat",
+   "g": "pillars",
+   "t": [
+    "Zakat and charity",
+    "Zakat ed elemosina",
+    "الزكاة والصدقة"
+   ],
+   "v": [
+    "9:60",
+    "2:261",
+    "2:271"
+   ],
+   "h": [
+    26
+   ],
+   "en": [
+    "Zakat is the third pillar: a yearly share of wealth that belongs by right to people in need. On savings, gold, silver and trade goods it is 2.5%, due when the wealth stays above a minimum (the nisab, about 85 g of gold or 595 g of silver) for one lunar year.",
+    "The Quran names eight groups who may receive it. Before the prayer of Eid al-Fitr there is also zakat al-fitr, a small gift of food for each member of the household; many mosques collect its value in money.",
+    "Sadaqah is any voluntary charity, and it is not only money: a kind word and moving something harmful off the road count too."
+   ],
+   "it": [
+    "La zakat è il terzo pilastro: una quota annuale della ricchezza che spetta di diritto a chi è nel bisogno. Su risparmi, oro, argento e merci è del 2,5%, dovuta quando la ricchezza resta sopra un minimo (il nisab, circa 85 g d’oro o 595 g d’argento) per un anno lunare.",
+    "Il Corano nomina otto categorie che possono riceverla. Prima della preghiera di Eid al-Fitr c’è anche la zakat al-fitr, un piccolo dono di cibo per ogni membro della famiglia; molte moschee ne raccolgono il valore in denaro.",
+    "La sadaqah è ogni elemosina volontaria, e non è solo denaro: contano anche una parola gentile e togliere un ostacolo dalla strada."
+   ],
+   "ar": [
+    "الزكاة هي الركن الثالث، وهي حق معلوم في المال لمستحقيه. ومقدارها في النقود والذهب والفضة وعروض التجارة ربع العشر، أي ٢٫٥٪، إذا بلغ المال النصاب (نحو ٨٥ غرامًا من الذهب أو ٥٩٥ غرامًا من الفضة) وحال عليه حول قمري.",
+    "وقد حدد القرآن ثمانية مصارف لها. وتجب زكاة الفطر عن كل فرد قبل صلاة العيد، وهي قدر يسير من الطعام، وتجمعها مساجد كثيرة نقدًا.",
+    "أما الصدقة فباب واسع لا يقتصر على المال: الكلمة الطيبة صدقة، وإماطة الأذى عن الطريق صدقة."
+   ]
+  },
+  {
+   "id": "ramadan",
+   "g": "pillars",
+   "t": [
+    "Fasting in Ramadan",
+    "Il digiuno di Ramadan",
+    "صيام رمضان"
+   ],
+   "v": [
+    "2:183",
+    "2:185",
+    "2:187"
+   ],
+   "h": [],
+   "en": [
+    "In the month of Ramadan, adult Muslims fast each day from dawn (Fajr) to sunset (Maghrib): no food, no drink and no marital relations. The aim is taqwa, awareness of Allah, so the tongue and the temper fast too.",
+    "The sick and travellers may break the fast and make up the days later. Women do not fast during menstruation or bleeding after childbirth, and make up those days. Pregnant or nursing women who fear harm may also break it. Someone with a lasting illness who cannot fast feeds a person in need for each day. Ask your doctor if fasting could affect your health.",
+    "- Suhoor, the meal before dawn, is a blessed one",
+    "- Iftar is at sunset, traditionally with dates and water",
+    "- Tarawih is the voluntary night prayer of the month"
+   ],
+   "it": [
+    "Nel mese di Ramadan i musulmani adulti digiunano ogni giorno dall’alba (Fajr) al tramonto (Maghrib): niente cibo, bevande né rapporti coniugali. Lo scopo è la taqwa, la consapevolezza di Allah, perciò digiunano anche la lingua e la collera.",
+    "I malati e i viaggiatori possono interrompere il digiuno e recuperare i giorni in seguito. Le donne non digiunano durante le mestruazioni o le perdite dopo il parto, e recuperano quei giorni. Possono interromperlo anche le donne incinte o che allattano, se temono un danno. Chi ha una malattia duratura e non può digiunare nutre un bisognoso per ogni giorno. Chiedi al medico se il digiuno può incidere sulla tua salute.",
+    "- Il suhoor, il pasto prima dell’alba, è un pasto benedetto",
+    "- L’iftar è al tramonto, per tradizione con datteri e acqua",
+    "- Il tarawih è la preghiera notturna volontaria del mese"
+   ],
+   "ar": [
+    "يصوم المسلم البالغ شهر رمضان من طلوع الفجر إلى غروب الشمس، ممسكًا عن الطعام والشراب والجماع. وغايته التقوى، فيصوم اللسان أيضًا عن السوء.",
+    "وللمريض والمسافر أن يفطرا ويقضيا. ولا تصوم الحائض والنفساء وتقضيان، وللحامل والمرضع الفطر عند خوف الضرر. ومن عجز لمرض دائم أطعم عن كل يوم مسكينًا. واستشر طبيبك إن كان الصوم قد يؤثر في صحتك.",
+    "- السحور قبل الفجر، وفيه بركة",
+    "- الإفطار عند الغروب، ويُستحب على التمر والماء",
+    "- التراويح، وهي قيام ليالي رمضان"
+   ]
+  },
+  {
+   "id": "hajj",
+   "g": "pillars",
+   "t": [
+    "Hajj and Umrah",
+    "Hajj e Umrah",
+    "الحج والعمرة"
+   ],
+   "v": [
+    "3:96",
+    "3:97",
+    "22:27",
+    "2:158"
+   ],
+   "h": [],
+   "en": [
+    "Hajj is the pilgrimage to Makkah, required once in a lifetime of those who have the health and the means. It takes place in the month of Dhul-Hijjah:",
+    "- 8th: entering ihram and going to Mina",
+    "- 9th: standing at Arafah, the central day, then the night at Muzdalifah",
+    "- 10th: stoning the pillar at Mina, sacrifice, cutting the hair, tawaf around the Kaaba and sa‘y. Muslims everywhere celebrate Eid al-Adha",
+    "- 11th to 13th: the days of Mina",
+    "- Before leaving: a farewell tawaf",
+    "Umrah is a shorter visit that can be made at any time of year: ihram, tawaf, walking between Safa and Marwa, and cutting the hair."
+   ],
+   "it": [
+    "L’Hajj è il pellegrinaggio alla Mecca, dovuto una volta nella vita da chi ne ha la salute e i mezzi. Si svolge nel mese di Dhul-Hijjah:",
+    "- 8: si entra nello stato di ihram e si va a Mina",
+    "- 9: la sosta ad Arafah, il giorno centrale, poi la notte a Muzdalifah",
+    "- 10: la lapidazione della stele a Mina, il sacrificio, il taglio dei capelli, il tawaf attorno alla Kaaba e il sa‘y. I musulmani di tutto il mondo celebrano Eid al-Adha",
+    "- dall’11 al 13: i giorni di Mina",
+    "- Prima di partire: il tawaf dell’addio",
+    "L’Umrah è una visita più breve, possibile in ogni momento dell’anno: ihram, tawaf, percorso tra Safa e Marwa e taglio dei capelli."
+   ],
+   "ar": [
+    "الحج فريضة مرة في العمر على من استطاع إليه سبيلًا، ويكون في شهر ذي الحجة:",
+    "- اليوم الثامن: الإحرام والذهاب إلى منى",
+    "- اليوم التاسع: الوقوف بعرفة، وهو ركن الحج الأعظم، ثم المبيت بمزدلفة",
+    "- اليوم العاشر: رمي جمرة العقبة والهدي والحلق أو التقصير وطواف الإفاضة والسعي، وهو يوم عيد الأضحى",
+    "- من الحادي عشر إلى الثالث عشر: أيام منى",
+    "- قبل السفر: طواف الوداع",
+    "والعمرة زيارة أقصر تصح في أي وقت من السنة: إحرام وطواف وسعي بين الصفا والمروة وحلق أو تقصير."
+   ]
+  },
+  {
+   "id": "quranbook",
+   "g": "guide",
+   "t": [
+    "What is the Quran?",
+    "Che cos’è il Corano?",
+    "ما هو القرآن؟"
+   ],
+   "v": [
+    "96:1",
+    "96:2",
+    "96:3",
+    "96:4",
+    "96:5",
+    "15:9",
+    "38:29"
+   ],
+   "h": [],
+   "en": [
+    "The Quran is the word of Allah, revealed in Arabic to the Prophet Muhammad ﷺ through the angel Jibril over about 23 years, from around 610 to 632 CE. It has 114 surahs, and Muslims have passed it on by heart and in writing ever since.",
+    "A translation conveys the meaning, but only the Arabic is the Quran itself, and it is what is recited in prayer. A good habit is a little every day, with the meaning, so that it can change something in us."
+   ],
+   "it": [
+    "Il Corano è la parola di Allah, rivelata in arabo al Profeta Muhammad ﷺ tramite l’angelo Jibril in circa 23 anni, dal 610 circa al 632 d.C. Ha 114 sure, e da allora i musulmani lo tramandano a memoria e per iscritto.",
+    "Una traduzione ne trasmette il significato, ma solo il testo arabo è il Corano, ed è quello che si recita in preghiera. Una buona abitudine è leggerne un po’ ogni giorno, con il significato, perché possa cambiare qualcosa in noi."
+   ],
+   "ar": [
+    "القرآن كلام الله، نزل بالعربية على النبي محمد ﷺ بواسطة جبريل عليه السلام في نحو ثلاث وعشرين سنة. وهو ١١٤ سورة، حفظه المسلمون في الصدور والسطور جيلًا بعد جيل.",
+    "والترجمة تنقل المعنى، أما القرآن فهو النص العربي، وبه تكون القراءة في الصلاة. ومن العادات الطيبة وِرد يومي ولو قلّ، مع التدبر والعمل."
+   ]
+  },
+  {
+   "id": "prophet",
+   "g": "guide",
+   "t": [
+    "The life of the Prophet ﷺ",
+    "La vita del Profeta ﷺ",
+    "سيرة النبي ﷺ"
+   ],
+   "v": [
+    "33:21",
+    "21:107",
+    "68:4",
+    "9:40"
+   ],
+   "h": [],
+   "en": [
+    "Muhammad ibn Abdullah ﷺ is the last of the prophets. Before prophethood his people already called him al-Amin, the Trustworthy. The dates below are approximate.",
+    "- 570: born in Makkah. His father died before his birth, and his mother when he was about six",
+    "- 595: marries Khadijah, the first to believe in him",
+    "- 610: the first revelation, in the cave of Hira, at the age of forty",
+    "- 622: the Hijrah to Madinah, where the Islamic calendar begins",
+    "- 624: the battle of Badr, followed by Uhud and the Trench",
+    "- 628: the treaty of Hudaybiyah",
+    "- 630: Makkah opens to him, and he pardons its people",
+    "- 632: the farewell pilgrimage, then his death in Madinah"
+   ],
+   "it": [
+    "Muhammad ibn Abdullah ﷺ è l’ultimo dei profeti. Già prima della profezia la sua gente lo chiamava al-Amin, il Fidato. Le date che seguono sono approssimative.",
+    "- 570: nasce alla Mecca. Il padre muore prima della sua nascita, la madre quando ha circa sei anni",
+    "- 595: sposa Khadijah, la prima a credere in lui",
+    "- 610: la prima rivelazione, nella grotta di Hira, a quarant’anni",
+    "- 622: l’Hijrah verso Medina, da cui inizia il calendario islamico",
+    "- 624: la battaglia di Badr, seguita da Uhud e dal Fossato",
+    "- 628: il trattato di Hudaybiyah",
+    "- 630: la Mecca si apre a lui, ed egli ne perdona gli abitanti",
+    "- 632: il pellegrinaggio d’addio, poi la sua morte a Medina"
+   ],
+   "ar": [
+    "محمد بن عبد الله ﷺ خاتم الأنبياء، وكان قومه يلقبونه قبل البعثة بالأمين. والتواريخ التالية تقريبية.",
+    "- ٥٧٠م: مولده في مكة. توفي أبوه قبل ولادته، وأمه وهو ابن ست سنين تقريبًا",
+    "- ٥٩٥م: زواجه من خديجة رضي الله عنها، أول من آمن به",
+    "- ٦١٠م: بدء الوحي في غار حراء وهو ابن أربعين سنة",
+    "- ٦٢٢م: الهجرة إلى المدينة، ومنها يبدأ التاريخ الهجري",
+    "- ٦٢٤م: غزوة بدر، ثم أُحد والخندق",
+    "- ٦٢٨م: صلح الحديبية",
+    "- ٦٣٠م: فتح مكة وعفوه عن أهلها",
+    "- ٦٣٢م: حجة الوداع ثم وفاته ﷺ في المدينة"
+   ]
+  },
+  {
+   "id": "prophets",
+   "g": "guide",
+   "t": [
+    "Prophets in the Quran",
+    "I profeti nel Corano",
+    "الأنبياء في القرآن"
+   ],
+   "v": [
+    "42:13",
+    "2:136",
+    "21:69",
+    "19:30"
+   ],
+   "h": [],
+   "en": [
+    "The Quran names twenty-five prophets, and Muslims honour them all. They brought one message: worship Allah alone and do good.",
+    "- Adam, the first human being",
+    "- Nuh (Noah), who built the ark",
+    "- Ibrahim (Abraham), who raised the Kaaba with his son Ismail",
+    "- Yusuf (Joseph), whose story fills a whole surah, the twelfth",
+    "- Musa (Moses), to whom Allah spoke, and who faced Pharaoh",
+    "- Isa (Jesus), son of Maryam, born without a father. Muslims honour him as a great prophet, not as the son of God",
+    "- Muhammad, the last of them. Peace be upon them all"
+   ],
+   "it": [
+    "Il Corano nomina venticinque profeti, e i musulmani li onorano tutti. Portarono un solo messaggio: adorare solo Allah e fare il bene.",
+    "- Adamo, il primo essere umano",
+    "- Nuh (Noè), che costruì l’arca",
+    "- Ibrahim (Abramo), che innalzò la Kaaba con il figlio Ismail",
+    "- Yusuf (Giuseppe), la cui storia riempie un’intera sura, la dodicesima",
+    "- Musa (Mosè), a cui Allah parlò e che affrontò Faraone",
+    "- Isa (Gesù), figlio di Maryam, nato senza padre. I musulmani lo onorano come un grande profeta, non come figlio di Dio",
+    "- Muhammad, l’ultimo di loro. Pace su tutti loro"
+   ],
+   "ar": [
+    "ذكر القرآن خمسة وعشرين نبيًا بأسمائهم، ونؤمن بهم جميعًا. ودعوتهم واحدة: عبادة الله وحده وعمل الصالحات.",
+    "- آدم، أبو البشر",
+    "- نوح، صانع السفينة",
+    "- إبراهيم، الذي رفع قواعد الكعبة مع ابنه إسماعيل",
+    "- يوسف، وقصته في سورة كاملة تحمل اسمه",
+    "- موسى، كليم الله، الذي واجه فرعون",
+    "- عيسى ابن مريم، وُلد من غير أب، وهو نبي كريم وعبد لله",
+    "- محمد، خاتمهم. عليهم جميعًا الصلاة والسلام"
+   ]
+  },
+  {
+   "id": "sunnah",
+   "g": "guide",
+   "t": [
+    "Sunnah and hadith",
+    "Sunnah e hadith",
+    "السنة والحديث"
+   ],
+   "v": [
+    "4:59",
+    "33:21",
+    "16:44"
+   ],
+   "h": [
+    28
+   ],
+   "en": [
+    "The Sunnah is the example of the Prophet ﷺ: what he said, did and approved. Hadith are the reports that carry it to us. They explain the Quran, for example by showing how to pray.",
+    "Scholars checked who passed on each report and graded it: sahih (sound), hasan (good) or da‘if (weak). The collections of al-Bukhari and Muslim are the most trusted among Sunni Muslims.",
+    "Before sharing a saying of the Prophet ﷺ online, check its source. Many popular ones have none."
+   ],
+   "it": [
+    "La Sunnah è l’esempio del Profeta ﷺ: ciò che disse, fece e approvò. Gli hadith sono i racconti che ce la trasmettono. Spiegano il Corano, per esempio mostrando come si prega.",
+    "Gli studiosi hanno verificato chi trasmise ogni racconto e ne hanno valutato il grado: sahih (autentico), hasan (buono) o da‘if (debole). Le raccolte di al-Bukhari e Muslim sono le più affidabili per i musulmani sunniti.",
+    "Prima di condividere online un detto del Profeta ﷺ, controllane la fonte. Molti di quelli più diffusi non ne hanno."
+   ],
+   "ar": [
+    "السنة هي هدي النبي ﷺ من قول وفعل وتقرير، والأحاديث هي الروايات التي نقلتها إلينا. وهي تبين القرآن، كبيان صفة الصلاة.",
+    "وقد محّص العلماء الأسانيد وحكموا على الأحاديث: صحيح وحسن وضعيف. وصحيحا البخاري ومسلم أوثق الكتب عند أهل السنة.",
+    "فتأكد من مصدر الحديث قبل نشره، فكثير مما ينتشر لا أصل له."
+   ]
+  },
+  {
+   "id": "character",
+   "g": "life",
+   "t": [
+    "Good character",
+    "Il buon carattere",
+    "حسن الخلق"
+   ],
+   "v": [
+    "49:11",
+    "49:12",
+    "41:34",
+    "25:63"
+   ],
+   "h": [
+    18,
+    16,
+    13
+   ],
+   "en": [
+    "Good character is worship too. The Prophet ﷺ taught that faith shows in how we treat people: at home, at work, in the street and online.",
+    "- Tell the truth and keep your promises",
+    "- Do not mock, spy or speak badly of people who are absent",
+    "- Hold back anger, and forgive",
+    "- Answer harm with something better",
+    "- Want for others the good you want for yourself"
+   ],
+   "it": [
+    "Anche il buon carattere è adorazione. Il Profeta ﷺ insegnò che la fede si vede da come trattiamo le persone: in casa, al lavoro, per strada e online.",
+    "- Di’ la verità e mantieni le promesse",
+    "- Non deridere, non spiare e non parlare male degli assenti",
+    "- Trattieni la collera e perdona",
+    "- Rispondi al male con qualcosa di migliore",
+    "- Desidera per gli altri il bene che desideri per te"
+   ],
+   "ar": [
+    "حسن الخلق عبادة. وقد علّمنا النبي ﷺ أن الإيمان يظهر في معاملة الناس: في البيت والعمل والطريق وعلى الشبكة.",
+    "- الصدق والوفاء بالوعد",
+    "- ترك السخرية والتجسس والغيبة",
+    "- كظم الغيظ والعفو",
+    "- دفع السيئة بالتي هي أحسن",
+    "- أن تحب للناس ما تحب لنفسك"
+   ]
+  },
+  {
+   "id": "parents",
+   "g": "life",
+   "t": [
+    "Parents",
+    "I genitori",
+    "بر الوالدين"
+   ],
+   "v": [
+    "17:23",
+    "17:24",
+    "31:14",
+    "31:15"
+   ],
+   "h": [],
+   "en": [
+    "The Quran places kindness to parents right after the worship of Allah. It asks for gentle words, patience in their old age, and prayers for them, during their life and after it.",
+    "This holds even if they are not Muslim. A person does not obey them in what Allah forbids, but still keeps them company with kindness.",
+    "A prayer for them: “My Lord, have mercy on them, as they raised me when I was a child.”"
+   ],
+   "it": [
+    "Il Corano mette la bontà verso i genitori subito dopo l’adorazione di Allah. Chiede parole gentili, pazienza nella loro vecchiaia e preghiere per loro, durante la loro vita e dopo.",
+    "Questo vale anche se non sono musulmani. Non si obbedisce loro in ciò che Allah vieta, ma si resta loro vicini con gentilezza.",
+    "Una preghiera per loro: “Signore mio, abbi misericordia di loro, come essi mi allevarono quando ero piccolo”."
+   ],
+   "ar": [
+    "قرن القرآن الإحسان إلى الوالدين بعبادة الله، وأمر بالقول الكريم والصبر عليهما في الكبر والدعاء لهما في حياتهما وبعد موتهما.",
+    "ويبقى ذلك وإن كانا غير مسلمين، فلا يُطاعان في معصية، لكن يُصاحبان بالمعروف.",
+    "ومن الدعاء لهما: رب ارحمهما كما ربياني صغيرًا."
+   ]
+  },
+  {
+   "id": "family",
+   "g": "life",
+   "t": [
+    "Marriage and family",
+    "Matrimonio e famiglia",
+    "الزواج والأسرة"
+   ],
+   "v": [
+    "30:21",
+    "4:19",
+    "4:1"
+   ],
+   "h": [],
+   "en": [
+    "The Quran describes marriage with three words: tranquillity, love and compassion. It is a contract that both freely accept, with witnesses and a gift (mahr) that belongs to the wife.",
+    "Husband and wife have rights and duties toward each other, and live together in kindness. The Prophet ﷺ helped with the work of his home and was gentle with children. Nothing in his example excuses violence or humiliation at home. Anyone living with it deserves safety and help."
+   ],
+   "it": [
+    "Il Corano descrive il matrimonio con tre parole: serenità, amore e compassione. È un contratto che entrambi accettano liberamente, con dei testimoni e un dono (mahr) che appartiene alla moglie.",
+    "Marito e moglie hanno diritti e doveri reciproci e vivono insieme con gentilezza. Il Profeta ﷺ aiutava nei lavori di casa ed era dolce con i bambini. Nulla nel suo esempio giustifica violenza o umiliazione in casa. Chi le subisce merita sicurezza e aiuto."
+   ],
+   "ar": [
+    "وصف القرآن الزواج بالسكن والمودة والرحمة. وهو عقد يقوم على رضا الطرفين، بشهود ومهر هو حق للزوجة.",
+    "وللزوجين حقوق وواجبات متبادلة، والعشرة بينهما بالمعروف. وكان النبي ﷺ في خدمة أهله رفيقًا بالأطفال. وليس في هديه ما يبرر العنف أو الإهانة، ومن يعاني ذلك يستحق الأمان والعون."
+   ]
+  },
+  {
+   "id": "neighbours",
+   "g": "life",
+   "t": [
+    "Neighbours and community",
+    "Vicini e comunità",
+    "الجار والمجتمع"
+   ],
+   "v": [
+    "4:36",
+    "49:10",
+    "49:13"
+   ],
+   "h": [
+    15,
+    36,
+    35
+   ],
+   "en": [
+    "Being good to a neighbour, Muslim or not, is a sign of faith. So is honouring a guest, visiting the sick and helping someone in difficulty.",
+    "The Quran says that people were made into nations and tribes so that they may know one another. No one is better because of origin or colour; what counts with Allah is righteousness."
+   ],
+   "it": [
+    "Essere buoni con il vicino, musulmano o no, è un segno di fede. Lo sono anche onorare l’ospite, visitare i malati e aiutare chi è in difficoltà.",
+    "Il Corano dice che gli esseri umani sono stati fatti popoli e tribù perché si conoscano. Nessuno è migliore per origine o colore; ciò che conta presso Allah è la rettitudine."
+   ],
+   "ar": [
+    "الإحسان إلى الجار، مسلمًا كان أو غير مسلم، من علامات الإيمان، وكذلك إكرام الضيف وعيادة المريض وإعانة المحتاج.",
+    "وقد جعل الله الناس شعوبًا وقبائل ليتعارفوا، فلا فضل لأحد بأصله أو لونه، وإنما بالتقوى."
+   ]
+  },
+  {
+   "id": "halal",
+   "g": "life",
+   "t": [
+    "Halal food and drink",
+    "Cibi e bevande halal",
+    "الحلال في الطعام والشراب"
+   ],
+   "v": [
+    "2:168",
+    "5:3",
+    "5:90",
+    "7:31"
+   ],
+   "h": [
+    6,
+    10
+   ],
+   "en": [
+    "Halal means permitted, and haram means forbidden. The general rule for food is that it is permitted unless there is evidence against it. Not permitted are:",
+    "- Pork and what is made from it",
+    "- Alcohol and other intoxicants",
+    "- Blood, and animals that died without proper slaughter",
+    "- Anything dedicated to other than Allah",
+    "Fish is permitted. When reading a label, check for gelatine, lard and alcohol. Scholars differ on some ingredients and on meat from ordinary shops, so ask someone you trust. In real necessity, with nothing else to eat, the prohibition is lifted. And in everything, avoid waste."
+   ],
+   "it": [
+    "Halal significa permesso e haram proibito. La regola generale per il cibo è che sia permesso, salvo prova contraria. Non sono permessi:",
+    "- Il maiale e ciò che ne deriva",
+    "- L’alcol e le altre sostanze inebrianti",
+    "- Il sangue e gli animali morti senza corretta macellazione",
+    "- Tutto ciò che è dedicato ad altri che Allah",
+    "Il pesce è permesso. Quando leggi un’etichetta, controlla gelatina, strutto e alcol. Gli studiosi differiscono su alcuni ingredienti e sulla carne dei negozi comuni: chiedi a una persona di fiducia. In caso di vera necessità, senza altro da mangiare, il divieto cade. E in tutto, evita gli sprechi."
+   ],
+   "ar": [
+    "الأصل في الأطعمة الحِلّ إلا ما دل الدليل على تحريمه. ومن المحرمات:",
+    "- لحم الخنزير وما يُشتق منه",
+    "- الخمر وسائر المسكرات",
+    "- الدم والميتة",
+    "- ما أُهلّ به لغير الله",
+    "والسمك حلال. وانتبه في المكونات إلى الجيلاتين وشحم الخنزير والكحول. وللعلماء تفصيل في بعض المكونات وفي لحوم المتاجر العامة، فاسأل من تثق بعلمه. وعند الضرورة يُباح للمضطر ما يحفظ حياته. ولا إسراف في كل حال."
+   ]
+  },
+  {
+   "id": "money",
+   "g": "life",
+   "t": [
+    "Honest work and money",
+    "Lavoro e denaro onesti",
+    "الكسب الحلال"
+   ],
+   "v": [
+    "4:29",
+    "2:275",
+    "83:1",
+    "83:2",
+    "83:3"
+   ],
+   "h": [
+    10
+   ],
+   "en": [
+    "Earning an honest living is praiseworthy. The Prophet ﷺ himself worked as a shepherd and a merchant.",
+    "- Trade is by free consent, without cheating or hiding defects",
+    "- Workers are paid what was agreed, on time",
+    "- Riba, interest on loans, is forbidden",
+    "- Gambling and bribery are forbidden",
+    "- Debts are written down and repaid, and those in difficulty are given time",
+    "Modern loans, insurance and investments raise detailed questions. Take them to a scholar who knows finance."
+   ],
+   "it": [
+    "Guadagnarsi da vivere onestamente è lodevole. Il Profeta ﷺ stesso lavorò come pastore e mercante.",
+    "- Il commercio avviene per libero consenso, senza imbrogli né difetti nascosti",
+    "- I lavoratori ricevono quanto pattuito, nei tempi giusti",
+    "- La riba, l’interesse sui prestiti, è vietata",
+    "- Il gioco d’azzardo e la corruzione sono vietati",
+    "- I debiti si mettono per iscritto e si restituiscono, e a chi è in difficoltà si dà tempo",
+    "Prestiti, assicurazioni e investimenti moderni pongono questioni dettagliate. Rivolgile a uno studioso esperto di finanza."
+   ],
+   "ar": [
+    "كسب الرزق الحلال عمل محمود، وقد رعى النبي ﷺ الغنم وعمل بالتجارة.",
+    "- البيع عن تراضٍ بلا غش ولا إخفاء للعيوب",
+    "- إعطاء العامل أجره المتفق عليه في وقته",
+    "- تحريم الربا",
+    "- تحريم القمار والرشوة",
+    "- كتابة الديون وسدادها، وإمهال المعسر",
+    "وفي القروض والتأمين والاستثمار المعاصر مسائل دقيقة، فاسأل فيها عالمًا مختصًا."
+   ]
+  },
+  {
+   "id": "modesty",
+   "g": "life",
+   "t": [
+    "Modesty",
+    "Il pudore",
+    "الحياء"
+   ],
+   "v": [
+    "24:30",
+    "24:31",
+    "7:26"
+   ],
+   "h": [
+    20
+   ],
+   "en": [
+    "Modesty (haya) is a quality of the heart that shows in speech, behaviour and dress. The Quran addresses men first and then women: lower the gaze and guard your dignity.",
+    "Dress for both is loose and covers the body. Most scholars hold that a Muslim woman covers her hair and body in front of men outside her close family. Modesty is also about avoiding showing off, and it never gives anyone the right to insult or harass another person."
+   ],
+   "it": [
+    "Il pudore (haya) è una qualità del cuore che si vede nel parlare, nel comportamento e nell’abbigliamento. Il Corano si rivolge prima agli uomini e poi alle donne: abbassate lo sguardo e custodite la vostra dignità.",
+    "Per entrambi l’abito è ampio e copre il corpo. La maggior parte degli studiosi ritiene che la musulmana copra i capelli e il corpo davanti agli uomini che non sono parenti stretti. Il pudore è anche evitare l’ostentazione, e non dà mai a nessuno il diritto di insultare o molestare un’altra persona."
+   ],
+   "ar": [
+    "الحياء خلق في القلب يظهر في القول والسلوك واللباس. وقد خاطب القرآن الرجال أولًا ثم النساء بغض البصر وحفظ الفرج.",
+    "ولباس الجميع ساتر فضفاض. وجمهور العلماء على أن المرأة المسلمة تستر شعرها وبدنها أمام غير محارمها. ومن الحياء ترك التباهي، ولا يبيح لأحد أن يهين غيره أو يؤذيه."
+   ]
+  },
+  {
+   "id": "knowledge",
+   "g": "life",
+   "t": [
+    "Seeking knowledge",
+    "Cercare la conoscenza",
+    "طلب العلم"
+   ],
+   "v": [
+    "96:1",
+    "96:4",
+    "20:114",
+    "16:43"
+   ],
+   "h": [
+    36
+   ],
+   "en": [
+    "The first word revealed was “Read”. Learning what you need for your worship is a duty, and useful knowledge of every kind is honoured.",
+    "- Start with the basics: belief, wudu, prayer",
+    "- Learn a little and practise it before moving on",
+    "- Prefer teachers to random posts and videos",
+    "- “I don’t know” is an honourable answer",
+    "Sunni Muslims have four great schools of law: Hanafi, Maliki, Shafi‘i and Hanbali. They agree on the foundations and differ, with respect, on details."
+   ],
+   "it": [
+    "La prima parola rivelata fu “Leggi”. Imparare ciò che serve per la propria adorazione è un dovere, e ogni conoscenza utile è onorata.",
+    "- Comincia dalle basi: fede, wudu, preghiera",
+    "- Impara poco e mettilo in pratica prima di andare avanti",
+    "- Preferisci i maestri a post e video casuali",
+    "- “Non lo so” è una risposta onorevole",
+    "I musulmani sunniti hanno quattro grandi scuole giuridiche: hanafita, malikita, shafi‘ita e hanbalita. Concordano sui fondamenti e differiscono, con rispetto, sui dettagli."
+   ],
+   "ar": [
+    "أول ما نزل من القرآن: اقرأ. وتعلّم ما تصح به العبادة واجب، وكل علم نافع محمود.",
+    "- ابدأ بالأساسيات: العقيدة والوضوء والصلاة",
+    "- تعلّم القليل واعمل به ثم زد",
+    "- خذ العلم عن أهله لا عن المنشورات العابرة",
+    "- قول \"لا أدري\" من العلم",
+    "ولأهل السنة أربعة مذاهب فقهية كبرى: الحنفي والمالكي والشافعي والحنبلي. تتفق في الأصول وتختلف في بعض الفروع مع الاحترام."
+   ]
+  },
+  {
+   "id": "earth",
+   "g": "life",
+   "t": [
+    "Caring for the earth",
+    "Prendersi cura della terra",
+    "رعاية الأرض"
+   ],
+   "v": [
+    "30:41",
+    "6:141",
+    "55:7",
+    "55:8"
+   ],
+   "h": [
+    17,
+    26
+   ],
+   "en": [
+    "The earth is a trust, and human beings are its caretakers. The Quran warns against corruption on land and sea, and against waste.",
+    "- Do not waste water, even when making wudu",
+    "- Be gentle with animals: feed them and never torment them",
+    "- Plant, share the harvest, and keep public places clean"
+   ],
+   "it": [
+    "La terra è un bene affidato, e gli esseri umani ne sono i custodi. Il Corano mette in guardia dalla corruzione sulla terra e nel mare, e dallo spreco.",
+    "- Non sprecare l’acqua, nemmeno per il wudu",
+    "- Sii gentile con gli animali: nutrili e non tormentarli mai",
+    "- Pianta, condividi il raccolto e tieni puliti i luoghi di tutti"
+   ],
+   "ar": [
+    "الأرض أمانة والإنسان مستخلف فيها. وقد نهى القرآن عن الفساد في البر والبحر وعن الإسراف.",
+    "- لا تسرف في الماء ولو في الوضوء",
+    "- ارفق بالحيوان وأطعمه ولا تعذبه",
+    "- اغرس وتصدق من الثمر وحافظ على نظافة الأماكن العامة"
+   ]
+  },
+  {
+   "id": "intention",
+   "g": "heart",
+   "t": [
+    "Sincere intention",
+    "L’intenzione sincera",
+    "النية والإخلاص"
+   ],
+   "v": [
+    "98:5",
+    "6:162"
+   ],
+   "h": [
+    1
+   ],
+   "en": [
+    "Every act is weighed by its intention. The same deed can be worship or show, depending on whom it is for. Sincerity (ikhlas) means doing it for Allah.",
+    "Even ordinary things, such as work, study, sleep or a meal with the family, become worship when done to please Him. Before you begin, ask yourself quietly: who is this for?"
+   ],
+   "it": [
+    "Ogni azione vale secondo l’intenzione. Lo stesso gesto può essere adorazione o ostentazione, a seconda di chi ne è il destinatario. La sincerità (ikhlas) è farlo per Allah.",
+    "Anche le cose comuni, come il lavoro, lo studio, il sonno o un pasto in famiglia, diventano adorazione se fatte per compiacerLo. Prima di iniziare, chiediti in silenzio: per chi lo faccio?"
+   ],
+   "ar": [
+    "الأعمال بالنيات، فالعمل الواحد قد يكون عبادة وقد يكون رياء بحسب القصد. والإخلاص أن يكون العمل لله.",
+    "وتصير العادات، كالعمل والدراسة والنوم والأكل مع الأهل، عبادات بالنية الصالحة. فاسأل نفسك قبل العمل: لمن أعمل؟"
+   ]
+  },
+  {
+   "id": "repentance",
+   "g": "heart",
+   "t": [
+    "Repentance",
+    "Il pentimento",
+    "التوبة"
+   ],
+   "v": [
+    "39:53",
+    "25:70",
+    "66:8",
+    "11:114"
+   ],
+   "h": [
+    42
+   ],
+   "en": [
+    "Everyone makes mistakes, and the door back to Allah stays open for as long as we live. Repentance (tawbah) has a few simple parts:",
+    "- Stop the wrong",
+    "- Regret it",
+    "- Resolve not to return to it",
+    "- If you wronged someone, return what is theirs or make it right",
+    "If you fall again, repent again. No sin is greater than Allah’s mercy, and despair is not part of faith."
+   ],
+   "it": [
+    "Tutti sbagliano, e la porta del ritorno ad Allah resta aperta finché viviamo. Il pentimento (tawbah) ha pochi semplici elementi:",
+    "- Smettere di fare il male",
+    "- Provarne rimorso",
+    "- Decidere di non tornarci",
+    "- Se hai fatto un torto a qualcuno, restituire ciò che è suo o rimediare",
+    "Se cadi di nuovo, pentiti di nuovo. Nessun peccato è più grande della misericordia di Allah, e la disperazione non fa parte della fede."
+   ],
+   "ar": [
+    "كل ابن آدم يخطئ، وباب التوبة مفتوح ما دام الإنسان حيًا. وشروط التوبة:",
+    "- الإقلاع عن الذنب",
+    "- الندم عليه",
+    "- العزم على عدم العودة إليه",
+    "- رد الحقوق إلى أصحابها",
+    "وإن عدت إلى الذنب فعد إلى التوبة. فرحمة الله أوسع من كل ذنب، ولا يأس مع الإيمان."
+   ]
+  },
+  {
+   "id": "patience",
+   "g": "heart",
+   "t": [
+    "Patience and gratitude",
+    "Pazienza e gratitudine",
+    "الصبر والشكر"
+   ],
+   "v": [
+    "2:153",
+    "2:155",
+    "2:156",
+    "94:5",
+    "94:6",
+    "14:7"
+   ],
+   "h": [
+    19
+   ],
+   "en": [
+    "Life moves between ease and hardship. A believer meets ease with gratitude (shukr) and hardship with patience (sabr), and both bring them closer to Allah.",
+    "Patience does not mean staying silent about injustice or refusing help. You can cry, see a doctor, talk to someone you trust, and still be patient. If the weight becomes too much, please ask for help; doing so does not contradict trust in Allah."
+   ],
+   "it": [
+    "La vita si muove tra agio e difficoltà. Il credente accoglie l’agio con gratitudine (shukr) e la difficoltà con pazienza (sabr), ed entrambi lo avvicinano ad Allah.",
+    "La pazienza non significa tacere davanti all’ingiustizia o rifiutare l’aiuto. Puoi piangere, andare dal medico, parlare con una persona di fiducia ed essere comunque paziente. Se il peso diventa troppo, chiedi aiuto: non contraddice la fiducia in Allah."
+   ],
+   "ar": [
+    "تتقلب الحياة بين يسر وعسر. والمؤمن يشكر في الرخاء ويصبر في الشدة، وفي كليهما خير له.",
+    "وليس الصبر سكوتًا عن الظلم ولا رفضًا للعون. فلك أن تبكي وتراجع الطبيب وتحدّث من تثق به وأنت صابر. وإن ثقل عليك الأمر فاطلب المساعدة، فذلك لا ينافي التوكل على الله."
+   ]
+  },
+  {
+   "id": "dua",
+   "g": "heart",
+   "t": [
+    "Making du‘a",
+    "La du‘a, l’invocazione",
+    "الدعاء"
+   ],
+   "v": [
+    "2:186",
+    "40:60",
+    "2:201",
+    "3:8"
+   ],
+   "h": [
+    10
+   ],
+   "en": [
+    "Du‘a is speaking to Allah directly, in any language, at any time. There is no need for special words.",
+    "- Begin by praising Allah and sending blessings on the Prophet ﷺ",
+    "- Ask sincerely, with certainty that He hears",
+    "- Ask for others too",
+    "- Do not be hasty",
+    "Good moments include prostration, the last part of the night, between the adhan and the iqamah, and while fasting. The answer may come as you asked, in another form, or be kept for the Hereafter. You will find ready du‘as in the Dhikr section."
+   ],
+   "it": [
+    "La du‘a è parlare direttamente ad Allah, in qualsiasi lingua e momento. Non servono parole speciali.",
+    "- Inizia lodando Allah e invocando la benedizione sul Profeta ﷺ",
+    "- Chiedi con sincerità, certo che Egli ti ode",
+    "- Chiedi anche per gli altri",
+    "- Non avere fretta",
+    "Tra i momenti migliori ci sono la prosternazione, l’ultima parte della notte, l’intervallo tra adhan e iqamah e il digiuno. La risposta può arrivare come l’hai chiesta, in altra forma, o essere conservata per l’Aldilà. Trovi invocazioni pronte nella sezione Dhikr."
+   ],
+   "ar": [
+    "الدعاء مناجاة لله بلا واسطة، بأي لغة وفي أي وقت، ولا يلزم فيه لفظ معين.",
+    "- ابدأ بحمد الله والصلاة على النبي ﷺ",
+    "- ادعُ بإخلاص ويقين",
+    "- ادعُ لغيرك أيضًا",
+    "- لا تستعجل الإجابة",
+    "ومن أوقات الإجابة السجود، والثلث الأخير من الليل، وبين الأذان والإقامة، وحال الصيام. وقد يُعجّل الجواب أو يُصرف به سوء أو يُدّخر للآخرة. وتجد أدعية جاهزة في قسم الذكر."
+   ]
+  },
+  {
+   "id": "friday",
+   "g": "days",
+   "t": [
+    "Friday",
+    "Il venerdì",
+    "يوم الجمعة"
+   ],
+   "v": [
+    "62:9",
+    "62:10"
+   ],
+   "h": [],
+   "en": [
+    "Friday is the best day of the week. Muslims gather at midday for the sermon and the prayer of Jumu‘ah, then go back to their work.",
+    "- Take a bath and wear clean clothes",
+    "- Go early and listen to the sermon in silence",
+    "- Read surah al-Kahf, the eighteenth, as many Muslims do",
+    "- Send many blessings on the Prophet ﷺ",
+    "- Make du‘a: there is an hour on Friday in which it is answered"
+   ],
+   "it": [
+    "Il venerdì è il giorno migliore della settimana. A mezzogiorno i musulmani si riuniscono per il sermone e la preghiera di Jumu‘ah, poi tornano al loro lavoro.",
+    "- Fai il bagno e indossa abiti puliti",
+    "- Vai presto e ascolta il sermone in silenzio",
+    "- Leggi la sura al-Kahf, la diciottesima, come fanno molti musulmani",
+    "- Invoca spesso la benedizione sul Profeta ﷺ",
+    "- Fai du‘a: il venerdì c’è un’ora in cui è esaudita"
+   ],
+   "ar": [
+    "الجمعة خير أيام الأسبوع، يجتمع فيه المسلمون للخطبة والصلاة ثم ينتشرون في أعمالهم.",
+    "- الاغتسال ولبس الثياب النظيفة",
+    "- التبكير والإنصات للخطبة",
+    "- قراءة سورة الكهف كما يفعل كثير من المسلمين",
+    "- الإكثار من الصلاة على النبي ﷺ",
+    "- الدعاء، ففي الجمعة ساعة إجابة"
+   ]
+  },
+  {
+   "id": "qadr",
+   "g": "days",
+   "t": [
+    "The Night of Decree",
+    "La Notte del Destino",
+    "ليلة القدر"
+   ],
+   "v": [
+    "97:1",
+    "97:2",
+    "97:3",
+    "97:4",
+    "97:5"
+   ],
+   "h": [],
+   "en": [
+    "Laylat al-Qadr is the night in Ramadan when the Quran began to be revealed. Worship on it is better than that of a thousand months.",
+    "Its exact date is not known. The Prophet ﷺ told us to look for it in the odd nights of the last ten: the 21st, 23rd, 25th, 27th and 29th. In the Islamic calendar the night comes before its day, so the 27th night begins at sunset on the 26th.",
+    "Pray, read the Quran, give charity and say: Allahumma innaka ‘afuwwun tuhibbu al-‘afwa fa‘fu ‘anni. “O Allah, You are Pardoning and You love to pardon, so pardon me.”"
+   ],
+   "it": [
+    "Laylat al-Qadr è la notte di Ramadan in cui iniziò la rivelazione del Corano. Adorare Allah in quella notte è meglio che farlo per mille mesi.",
+    "La data esatta non è conosciuta. Il Profeta ﷺ ci disse di cercarla nelle notti dispari delle ultime dieci: 21, 23, 25, 27 e 29. Nel calendario islamico la notte precede il giorno, perciò la ventisettesima notte inizia al tramonto del 26.",
+    "Prega, leggi il Corano, fai l’elemosina e di’: Allahumma innaka ‘afuwwun tuhibbu al-‘afwa fa‘fu ‘anni. “O Allah, Tu sei Indulgente e ami l’indulgenza, sii dunque indulgente con me”."
+   ],
+   "ar": [
+    "ليلة القدر من ليالي رمضان، وفيها ابتدأ نزول القرآن، والعبادة فيها خير من عبادة ألف شهر.",
+    "ولا يُعلم وقتها على التعيين. وقد أمر النبي ﷺ بتحريها في الوتر من العشر الأواخر: ٢١ و٢٣ و٢٥ و٢٧ و٢٩. والليلة في التقويم الهجري تسبق نهارها، فليلة السابع والعشرين تبدأ عند غروب شمس اليوم السادس والعشرين.",
+    "فأكثر من الصلاة والقرآن والصدقة، وقل: اللهم إنك عفو تحب العفو فاعف عني."
+   ]
+  },
+  {
+   "id": "eid",
+   "g": "days",
+   "t": [
+    "The two Eids",
+    "Le due feste",
+    "العيدان"
+   ],
+   "v": [
+    "2:185",
+    "22:37",
+    "108:1",
+    "108:2"
+   ],
+   "h": [],
+   "en": [
+    "Islam has two yearly festivals. Eid al-Fitr, on 1 Shawwal, celebrates the end of Ramadan. Eid al-Adha, on 10 Dhul-Hijjah, falls during Hajj and recalls the devotion of Ibrahim.",
+    "- Bathe, wear your best clothes and go to the Eid prayer",
+    "- Say the takbir: Allahu akbar, Allahu akbar, la ilaha illa Allah",
+    "- Give zakat al-fitr before the prayer of Eid al-Fitr",
+    "- At Eid al-Adha, those who can offer a sacrifice and share the meat with family, neighbours and the poor",
+    "- Visit people, make peace, and greet one another: Eid mubarak",
+    "You can see both dates in the calendar on the Today page."
+   ],
+   "it": [
+    "L’Islam ha due feste annuali. Eid al-Fitr, il 1° Shawwal, celebra la fine di Ramadan. Eid al-Adha, il 10 Dhul-Hijjah, cade durante l’Hajj e ricorda la devozione di Ibrahim.",
+    "- Fai il bagno, indossa gli abiti migliori e vai alla preghiera dell’Eid",
+    "- Di’ il takbir: Allahu akbar, Allahu akbar, la ilaha illa Allah",
+    "- Dai la zakat al-fitr prima della preghiera di Eid al-Fitr",
+    "- A Eid al-Adha, chi può offre un sacrificio e ne condivide la carne con famiglia, vicini e poveri",
+    "- Fai visita alle persone, fai pace e scambia gli auguri: Eid mubarak",
+    "Trovi entrambe le date nel calendario della pagina Oggi."
+   ],
+   "ar": [
+    "للمسلمين عيدان: عيد الفطر في ١ شوال بعد تمام رمضان، وعيد الأضحى في ١٠ ذي الحجة في أيام الحج، وفيه تذكير بطاعة إبراهيم عليه السلام.",
+    "- الاغتسال ولبس أحسن الثياب وحضور صلاة العيد",
+    "- التكبير: الله أكبر الله أكبر لا إله إلا الله",
+    "- إخراج زكاة الفطر قبل صلاة عيد الفطر",
+    "- الأضحية لمن قدر، وتوزيع لحمها على الأهل والجيران والفقراء",
+    "- صلة الرحم والتصالح والتهنئة: عيد مبارك",
+    "وتجد التاريخين في التقويم بصفحة اليوم."
+   ]
+  }
+ ],
+ "hadith": [
+  {
+   "t": [
+    "Actions go by intentions",
+    "Le azioni valgono per le intenzioni",
+    "إنما الأعمال بالنيات"
+   ],
+   "en": "It is narrated on the authority of Amirul Mu'minin, Abu Hafs 'Umar bin al-Khattab (ra) who said: I heard the Messenger of Allah (ﷺ) say: \"Actions are (judged) by motives (niyyah), so each man will have what he intended. Thus, he whose migration (hijrah) was to Allah and His Messenger, his migration is to Allah and His Messenger; but he whose migration was for some worldly thing he might gain, or for a wife he might marry, his migration is to that for which he migrated.\" [Bukhari & Muslim]",
+   "it": "Le azioni valgono secondo le intenzioni, e ognuno avrà ciò che ha inteso. Chi è emigrato per Allah e il Suo Messaggero, la sua emigrazione è per Allah e il Suo Messaggero; e chi è emigrato per ottenere un bene di questo mondo o per sposare una donna, la sua emigrazione è per ciò verso cui è emigrato.",
+   "ar": "عَنْ أَمِيرِ الْمُؤْمِنِينَ أَبِي حَفْصٍ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: \" إنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوْ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إلَى مَا هَاجَرَ إلَيْهِ\". رَوَاهُ إِمَامَا الْمُحَدِّثِينَ أَبُو عَبْدِ اللهِ مُحَمَّدُ بنُ إِسْمَاعِيل بن إِبْرَاهِيم بن الْمُغِيرَة بن بَرْدِزبَه الْبُخَارِيُّ الْجُعْفِيُّ [رقم:1]، وَأَبُو الْحُسَيْنِ مُسْلِمٌ بنُ الْحَجَّاج بن مُسْلِم الْقُشَيْرِيُّ النَّيْسَابُورِيُّ [رقم:1907] رَضِيَ اللهُ عَنْهُمَا فِي \"صَحِيحَيْهِمَا\" اللذَينِ هُمَا أَصَحُّ الْكُتُبِ الْمُصَنَّفَةِ"
+  },
+  {
+   "t": [
+    "Islam, faith and excellence",
+    "Islam, fede ed eccellenza",
+    "الإسلام والإيمان والإحسان"
+   ],
+   "en": "Also on the authority of `Umar (ra) who said: While we were one day sitting with the Messenger of Allah (ﷺ) there appeared before us a man dressed in extremely white clothes and with very black hair. No traces of journeying were visible on him, and none of us knew him. He sat down close by the Prophet (ﷺ) rested his knees against the knees of the Prophet (ﷺ) and placed his palms over his thighs, and said: \"O Muhammad! Inform me about Islam.\" The Messenger of Allah (ﷺ) replied: \"Islam is that you should testify that there is no deity worthy of worship except Allah and that Muhammad is His Messenger (ﷺ), that you should perform salah (ritual prayer), pay the zakah, fast during Ramadan, and perform Hajj (pilgrimage) to the House (the Ka`bah at Makkah), if you can find a way to it (or find the means for making the journey to it).\" He said: \"You have spoken the truth.\" We were astonished at his thus questioning him (ﷺ) and then telling him that he was right, but he went on to say, \"Inform me about Iman (faith).\" He (the Prophet) answered, \"It is that you believe in Allah and His angels and His Books and His Messengers and in the Last Day, and in fate (qadar), both in its good and in its evil aspects.\" He said, \"You have spoken the truth.\" Then he (the man) said, \"Inform me about Ihsan.\" He (the Prophet) answered, \"It is that you should serve Allah as though you could see Him, for though you cannot see Him yet He sees you.\" He said, \"Inform me about the Hour.\" He (the Prophet) said, \"About that the one questioned knows no more than the questioner.\" So he said, \"Well, inform me about its signs.\" He said, \"They are that the slave-girl will give birth to her mistress and that you will see the barefooted ones, the naked, the destitute, the herdsmen of the sheep (competing with each other) in raising lofty buildings.\" Thereupon the man went off. I waited a while, and then he (the Prophet) said, \"O `Umar, do you know who that questioner was?\" I replied, \"Allah and His Messenger know better.\" He said, \"That was Jibril. He came to teach you your religion.\" [Muslim]",
+   "it": "Un giorno, mentre eravamo seduti con il Messaggero di Allah ﷺ, apparve un uomo dalle vesti bianchissime e dai capelli nerissimi. Chiese dell’Islam, e il Profeta ﷺ rispose: testimoniare che non c’è dio all’infuori di Allah e che Muhammad è il Messaggero di Allah, compiere la preghiera, versare la zakat, digiunare in Ramadan e fare il pellegrinaggio alla Casa, se ne hai la possibilità. Chiese della fede: credere in Allah, nei Suoi angeli, nei Suoi libri, nei Suoi messaggeri, nell’Ultimo Giorno e nel destino, nel bene e nel male. Chiese dell’eccellenza (ihsan): adorare Allah come se Lo vedessi, poiché, se tu non Lo vedi, Egli vede te. Chiese dell’Ora: chi è interrogato non ne sa più di chi interroga; e ne indicò i segni: che la schiava partorisca la propria padrona, e che tu veda pastori scalzi, spogli e poveri gareggiare nel costruire alti edifici. Poi disse: “Era Gabriele, venuto a insegnarvi la vostra religione”.",
+   "ar": "عَنْ عُمَرَ رَضِيَ اللهُ عَنْهُ أَيْضًا قَالَ: بَيْنَمَا نَحْنُ جُلُوسٌ عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم ذَاتَ يَوْمٍ، إذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ، شَدِيدُ سَوَادِ الشَّعْرِ، لَا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ، وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ. حَتَّى جَلَسَ إلَى النَّبِيِّ صلى الله عليه وسلم. فَأَسْنَدَ رُكْبَتَيْهِ إلَى رُكْبَتَيْهِ، وَوَضَعَ كَفَّيْهِ عَلَى فَخِذَيْهِ، وَقَالَ: يَا مُحَمَّدُ أَخْبِرْنِي عَنْ الْإِسْلَامِ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْإِسْلَامُ أَنْ تَشْهَدَ أَنْ لَا إلَهَ إلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَتُقِيمَ الصَّلَاةَ، وَتُؤْتِيَ الزَّكَاةَ، وَتَصُومَ رَمَضَانَ، وَتَحُجَّ الْبَيْتَ إنْ اسْتَطَعْت إلَيْهِ سَبِيلًا. قَالَ: صَدَقْت. فَعَجِبْنَا لَهُ يَسْأَلُهُ وَيُصَدِّقُهُ! قَالَ: فَأَخْبِرْنِي عَنْ الْإِيمَانِ. قَالَ: أَنْ تُؤْمِنَ بِاَللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ. قَالَ: صَدَقْت. قَالَ: فَأَخْبِرْنِي عَنْ الْإِحْسَانِ. قَالَ: أَنْ تَعْبُدَ اللَّهَ كَأَنَّك تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاك. قَالَ: فَأَخْبِرْنِي عَنْ السَّاعَةِ. قَالَ: مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنْ السَّائِلِ. قَالَ: فَأَخْبِرْنِي عَنْ أَمَارَاتِهَا؟ قَالَ: أَنْ تَلِدَ الْأَمَةُ رَبَّتَهَا، وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبُنْيَانِ. ثُمَّ انْطَلَقَ، فَلَبِثْتُ مَلِيًّا، ثُمَّ قَالَ: يَا عُمَرُ أَتَدْرِي مَنْ السَّائِلُ؟. ‫‬قُلْتُ: اللَّهُ وَرَسُولُهُ أَعْلَمُ. قَالَ: فَإِنَّهُ جِبْرِيلُ أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "The five pillars",
+    "I cinque pilastri",
+    "بني الإسلام على خمس"
+   ],
+   "en": "On the authority of Abdullah, the son of Umar ibn al-Khattab (ra), who said: I heard the Messenger of Allah (ﷺ) say, \"Islam has been built on five [pillars]: testifying that there is no deity worthy of worship except Allah and that Muhammad is the Messenger of Allah, establishing the salah (prayer), paying the zakat (obligatory charity), making the hajj (pilgrimage) to the House, and fasting in Ramadhan.\" [Bukhari & Muslim]",
+   "it": "L’Islam è costruito su cinque pilastri: testimoniare che non c’è dio all’infuori di Allah e che Muhammad è il Messaggero di Allah, compiere la preghiera, versare la zakat, fare il pellegrinaggio alla Casa e digiunare in Ramadan.",
+   "ar": "عَنْ أَبِي عَبْدِ الرَّحْمَنِ عَبْدِ اللَّهِ بْنِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: سَمِعْت رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إلَهَ إلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Creation and destiny",
+    "La creazione e il destino",
+    "الخلق والقدر"
+   ],
+   "en": "On the authority of Abdullah ibn Masood (ra), who said: The Messenger of Allah (ﷺ), and he is the truthful, the believed, narrated to us, “Verily the creation of each one of you is brought together in his mother’s womb for forty days in the form of a nutfah (a drop), then he becomes an alaqah (clot of blood) for a like period, then a mudghah (morsel of flesh) for a like period, then there is sent to him the angel who blows his soul into him and who is commanded with four matters: to write down his rizq (sustenance), his life span, his actions, and whether he will be happy or unhappy (i.e., whether or not he will enter Paradise). By the One, other than Whom there is no deity, verily one of you performs the actions of the people of Paradise until there is but an arms length between him and it, and that which has been written overtakes him, and so he acts with the actions of the people of the Hellfire and thus enters it; and verily one of you performs the actions of the people of the Hellfire, until there is but an arms length between him and it, and that which has been written overtakes him and so he acts with the actions of the people of Paradise and thus he enters it.” [Bukhari & Muslim]",
+   "it": "La creazione di ognuno di voi si raccoglie nel ventre della madre per quaranta giorni come goccia, poi è un grumo per altrettanto tempo, poi un pezzetto di carne per altrettanto tempo. Poi gli viene inviato l’angelo, che gli insuffla lo spirito e riceve l’ordine di scrivere quattro cose: il suo sostentamento, la durata della sua vita, le sue azioni e se sarà felice o infelice. Per Colui all’infuori del Quale non c’è dio: uno di voi può compiere le azioni della gente del Paradiso finché tra lui e quello non resta che un braccio, poi lo raggiunge ciò che è scritto, compie le azioni della gente del Fuoco e vi entra; e uno di voi può compiere le azioni della gente del Fuoco finché tra lui e quello non resta che un braccio, poi lo raggiunge ciò che è scritto, compie le azioni della gente del Paradiso e vi entra.",
+   "ar": "عَنْ أَبِي عَبْدِ الرَّحْمَنِ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ قَالَ: حَدَّثَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم -وَهُوَ الصَّادِقُ الْمَصْدُوقُ-: إنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْمًا نُطْفَةً، ثُمَّ يَكُونُ عَلَقَةً مِثْلَ ذَلِكَ، ثُمَّ يَكُونُ مُضْغَةً مِثْلَ ذَلِكَ، ثُمَّ يُرْسَلُ إلَيْهِ الْمَلَكُ فَيَنْفُخُ فِيهِ الرُّوحَ، وَيُؤْمَرُ بِأَرْبَعِ كَلِمَاتٍ: بِكَتْبِ رِزْقِهِ، وَأَجَلِهِ، وَعَمَلِهِ، وَشَقِيٍّ أَمْ سَعِيدٍ؛ فَوَاَللَّهِ الَّذِي لَا إلَهَ غَيْرُهُ إنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ الْجَنَّةِ حَتَّى مَا يَكُونُ بَيْنَهُ وَبَيْنَهَا إلَّا ذِرَاعٌ فَيَسْبِقُ عَلَيْهِ الْكِتَابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ فَيَدْخُلُهَا. وَإِنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ حَتَّى مَا يَكُونُ بَيْنَهُ وَبَيْنَهَا إلَّا ذِرَاعٌ فَيَسْبِقُ عَلَيْهِ الْكِتَابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ الْجَنَّةِ فَيَدْخُلُهَا. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Nothing added to the religion",
+    "Nulla da aggiungere alla religione",
+    "رد البدع"
+   ],
+   "en": "On the authority of the mother of the faithful, Aisha (ra), who said: The Messenger of Allah (ﷺ) said, “He who innovates something in this matter of ours (i.e., Islam) that is not of it will have it rejected (by Allah).” [Bukhari & Muslim] In another version in Muslim it reads: “He who does an act which we have not commanded, will have it rejected (by Allah).”",
+   "it": "Chi introduce in questa nostra religione qualcosa che non ne fa parte, ciò sarà respinto.",
+   "ar": "عَنْ أُمِّ الْمُؤْمِنِينَ أُمِّ عَبْدِ اللَّهِ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ: قَالَ: رَسُولُ اللَّهِ صلى الله عليه وسلم مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ [رَوَاهُ الْبُخَارِيُّ]،[وَمُسْلِمٌ] وَفِي رِوَايَةٍ لِمُسْلِمٍ: مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ"
+  },
+  {
+   "t": [
+    "The clear and the doubtful",
+    "Il chiaro e il dubbio",
+    "الحلال بيّن والحرام بيّن"
+   ],
+   "en": "On the authority of an-Nu’man ibn Basheer (ra), who said: I heard the Messenger of Allah (ﷺ) say, “That which is lawful is clear and that which is unlawful is clear, and between the two of them are doubtful matters about which many people do not know. Thus he who avoids doubtful matters clears himself in regard to his religion and his honor, but he who falls into doubtful matters [eventually] falls into that which is unlawful, like the shepherd who pastures around a sanctuary, all but grazing therein. Truly every king has a sanctuary, and truly Allah’s sanctuary is His prohibitions. Truly in the body there is a morsel of flesh, which, if it be whole, all the body is whole, and which, if it is diseased, all of [the body] is diseased. Truly, it is the heart.” [Bukhari & Muslim]",
+   "it": "Il lecito è chiaro e l’illecito è chiaro, e tra i due vi sono cose dubbie che molti non conoscono. Chi evita le cose dubbie preserva la propria religione e il proprio onore; chi vi cade finisce nell’illecito, come il pastore che pascola attorno a un terreno riservato e presto vi entra. Ogni re ha un terreno riservato, e quello di Allah sono i Suoi divieti. Nel corpo c’è un pezzetto di carne: se è sano, tutto il corpo è sano; se è corrotto, tutto il corpo è corrotto. È il cuore.",
+   "ar": "عَنْ أَبِي عَبْدِ اللَّهِ النُّعْمَانِ بْنِ بَشِيرٍ رَضِيَ اللَّهُ عَنْهُمَا، قَالَ: سَمِعْت رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: إنَّ الْحَلَالَ بَيِّنٌ، وَإِنَّ الْحَرَامَ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ لَا يَعْلَمُهُنَّ كَثِيرٌ مِنْ النَّاسِ، فَمَنْ اتَّقَى الشُّبُهَاتِ فَقْد اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ، وَمَنْ وَقَعَ فِي الشُّبُهَاتِ وَقَعَ فِي الْحَرَامِ، كَالرَّاعِي يَرْعَى حَوْلَ الْحِمَى يُوشِكُ أَنْ يَرْتَعَ فِيهِ، أَلَا وَإِنَّ لِكُلِّ مَلِكٍ حِمًى، أَلَا وَإِنَّ حِمَى اللَّهِ مَحَارِمُهُ، أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً إذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ، أَلَا وَهِيَ الْقَلْبُ. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Religion is sincerity",
+    "La religione è sincerità",
+    "الدين النصيحة"
+   ],
+   "en": "On the authority of Tameem ibn Aus ad-Daree (ra): The Prophet (ﷺ) said, “The deen (religion) is naseehah (advice, sincerity).” We said, “To whom?” He (ﷺ) said, “To Allah, His Book, His Messenger, and to the leaders of the Muslims and their common folk.” [Muslim]",
+   "it": "“La religione è consiglio sincero”. Chiedemmo: “Verso chi?”. Disse: “Verso Allah, il Suo Libro, il Suo Messaggero, le guide dei musulmani e tutti loro”.",
+   "ar": "عَنْ أَبِي رُقَيَّةَ تَمِيمِ بْنِ أَوْسٍ الدَّارِيِّ رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ: \"الدِّينُ النَّصِيحَةُ.\" قُلْنَا: لِمَنْ؟ قَالَ: \"لِلَّهِ، وَلِكِتَابِهِ، وَلِرَسُولِهِ، وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ.\" [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "The protection of life and property",
+    "L’inviolabilità della vita e dei beni",
+    "حرمة الدم والمال"
+   ],
+   "en": "On the authority of Abdullah ibn Umar (ra): The Messenger of Allah (ﷺ) said, \"I have been ordered to fight against the people until they testify that there is none worthy of worship except Allah and that Muhammad is the Messenger of Allah, and until they establish the salah and pay the zakat. And if they do that then they will have gained protection from me for their lives and property, unless [they commit acts that are punishable] in Islam, and their reckoning will be with Allah.\" [Bukhari & Muslim]",
+   "it": "Mi è stato ordinato di combattere la gente finché non testimoni che non c’è dio all’infuori di Allah e che Muhammad è il Messaggero di Allah, compia la preghiera e versi la zakat. Se lo fanno, la loro vita e i loro beni sono protetti da parte mia, salvo quanto stabilito dalla legge dell’Islam, e il loro conto spetta ad Allah.",
+   "ar": "عَنْ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ: أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إلَهَ إلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَيُقِيمُوا الصَّلَاةَ، وَيُؤْتُوا الزَّكَاةَ؛ فَإِذَا فَعَلُوا ذَلِكَ عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إلَّا بِحَقِّ الْإِسْلَامِ، وَحِسَابُهُمْ عَلَى اللَّهِ تَعَالَى. [رَوَاهُ الْبُخَارِيُّ]،[وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Do what you can",
+    "Fate ciò che potete",
+    "فأتوا منه ما استطعتم"
+   ],
+   "en": "On the authority of Abu Hurayrah (ra): I heard the Messenger of Allah (ﷺ) say, “What I have forbidden for you, avoid. What I have ordered you [to do], do as much of it as you can. For verily, it was only the excessive questioning and their disagreeing with their Prophets that destroyed [the nations] who were before you.” [Bukhari & Muslim]",
+   "it": "Ciò che vi ho vietato, evitatelo; ciò che vi ho ordinato, fatene quanto potete. Chi vi precedette fu distrutto dalle troppe domande e dai contrasti con i propri profeti.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ عَبْدِ الرَّحْمَنِ بْنِ صَخْرٍ رَضِيَ اللهُ عَنْهُ قَالَ: سَمِعْت رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: مَا نَهَيْتُكُمْ عَنْهُ فَاجْتَنِبُوهُ، وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ، فَإِنَّمَا أَهْلَكَ الَّذِينَ مِنْ قَبْلِكُمْ كَثْرَةُ مَسَائِلِهِمْ وَاخْتِلَافُهُمْ عَلَى أَنْبِيَائِهِمْ. [رَوَاهُ الْبُخَارِيُّ]،[وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Allah accepts only what is good",
+    "Allah accetta solo ciò che è buono",
+    "إن الله طيب"
+   ],
+   "en": "On the authority of Abu Hurayrah (ra): The Messenger of Allah (ﷺ) said, “Allah the Almighty is Good and accepts only that which is good. And verily Allah has commanded the believers to do that which He has commanded the Messengers. So the Almighty has said: “O (you) Messengers! Eat of the tayyibat [all kinds of halal (legal) foods], and perform righteous deeds.” [23:51] and the Almighty has said: “O you who believe! Eat of the lawful things that We have provided you.” [2:172]” Then he (ﷺ) mentioned [the case] of a man who, having journeyed far, is disheveled and dusty, and who spreads out his hands to the sky saying “O Lord! O Lord!,” while his food is haram (unlawful), his drink is haram, his clothing is haram, and he has been nourished with haram, so how can [his supplication] be answered? [Muslim]",
+   "it": "Allah è buono e accetta solo ciò che è buono. Ha ordinato ai credenti ciò che ordinò ai messaggeri: “O messaggeri, mangiate cose buone e fate il bene”, e: “O voi che credete, mangiate le cose buone che vi abbiamo concesso”. Poi il Profeta ﷺ parlò di un uomo che viaggia a lungo, spettinato e impolverato, e tende le mani al cielo: “Signore, Signore!”, mentre il suo cibo è illecito, la sua bevanda è illecita, il suo vestito è illecito ed è stato nutrito con l’illecito. Come potrebbe essere esaudito?",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \"إنَّ اللَّهَ طَيِّبٌ لَا يَقْبَلُ إلَّا طَيِّبًا، وَإِنَّ اللَّهَ أَمَرَ الْمُؤْمِنِينَ بِمَا أَمَرَ بِهِ الْمُرْسَلِينَ فَقَالَ تَعَالَى: \"يَا أَيُّهَا الرُّسُلُ كُلُوا مِنْ الطَّيِّبَاتِ وَاعْمَلُوا صَالِحًا\"، وَقَالَ تَعَالَى: \"يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِنْ طَيِّبَاتِ مَا رَزَقْنَاكُمْ\" ثُمَّ ذَكَرَ الرَّجُلَ يُطِيلُ السَّفَرَ أَشْعَثَ أَغْبَرَ يَمُدُّ يَدَيْهِ إلَى السَّمَاءِ: يَا رَبِّ! يَا رَبِّ! وَمَطْعَمُهُ حَرَامٌ، وَمَشْرَبُهُ حَرَامٌ، وَمَلْبَسُهُ حَرَامٌ، وَغُذِّيَ بِالْحَرَامِ، فَأَنَّى يُسْتَجَابُ لَهُ؟\". [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Leave what makes you doubt",
+    "Lascia ciò che ti dà dubbio",
+    "دع ما يريبك"
+   ],
+   "en": "On the authority of Abu Muhammad al-Hasan ibn Ali ibn Abee Talib (may Allah be pleased with him), the grandson of the Messenger of Allah (peace and blessings of Allah be upon him), and the one much loved by him, who said: I memorised from the Messenger of Allah (peace and blessings of Allah be upon him): “Leave that which makes you doubt for that which does not make you doubt.” [At-Tirmidhi] [An-Nasai] At-Tirmidhi said that it was a good and sound (hasan saheeh) hadeeth",
+   "it": "Lascia ciò che ti dà dubbio per ciò che non te ne dà.",
+   "ar": "عَنْ أَبِي مُحَمَّدٍ الْحَسَنِ بْنِ عَلِيِّ بْنِ أَبِي طَالِبٍ سِبْطِ رَسُولِ اللَّهِ صلى الله عليه وسلم وَرَيْحَانَتِهِ رَضِيَ اللَّهُ عَنْهُمَا، قَالَ: حَفِظْت مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم دَعْ مَا يُرِيبُك إلَى مَا لَا يُرِيبُك. رَوَاهُ التِّرْمِذِيُّ [رقم:2520]، [وَالنَّسَائِيّ] وَقَالَ التِّرْمِذِيُّ: حَدِيثٌ حَسَنٌ صَحِيحٌ"
+  },
+  {
+   "t": [
+    "Leave what does not concern you",
+    "Lascia ciò che non ti riguarda",
+    "ترك ما لا يعني"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Part of the perfection of one’s Islam is his leaving that which does not concern him.” A hasan (good) hadeeth which was related by at-Tirmidhi and others in this fashion",
+   "it": "Fa parte del buon Islam di una persona lasciare ciò che non la riguarda.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ حُسْنِ إسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ. حَدِيثٌ حَسَنٌ، رَوَاهُ التِّرْمِذِيُّ [رقم: 2318]، ابن ماجه"
+  },
+  {
+   "t": [
+    "Love for others what you love for yourself",
+    "Desidera per gli altri ciò che desideri per te",
+    "محبة الخير للناس"
+   ],
+   "en": "On the authority of Abu Hamzah Anas bin Malik (may Allah be pleased with him) — the servant of the Messenger of Allah (peace and blessings of Allah be upon him) — that the Prophet (peace and blessings of Allah be upon him) said: None of you [truly] believes until he loves for his brother that which he loves for himself. [Al-Bukhari] [Muslim]",
+   "it": "Nessuno di voi crede davvero finché non desidera per suo fratello ciò che desidera per sé stesso.",
+   "ar": "عَنْ أَبِي حَمْزَةَ أَنَسِ بْنِ مَالِكٍ رَضِيَ اللهُ عَنْهُ خَادِمِ رَسُولِ اللَّهِ صلى الله عليه وسلم عَنْ النَّبِيِّ صلى الله عليه وسلم قَالَ: لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ. رَوَاهُ الْبُخَارِيُّ [رقم:13]، وَمُسْلِمٌ [رقم:45]. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "The sanctity of life",
+    "La sacralità della vita",
+    "حرمة دم المسلم"
+   ],
+   "en": "On the authority of Ibn Masood (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “It is not permissible to spill the blood of a Muslim except in three [instances]: the married person who commits adultery, a life for a life, and the one who forsakes his religion and separates from the community.” [Al-Bukhari] [Muslim]",
+   "it": "Non è lecito versare il sangue di un musulmano se non in tre casi: la persona sposata che commette adulterio, vita per vita, e chi abbandona la religione separandosi dalla comunità.",
+   "ar": "عَنْ ابْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ [ يشهد أن لا إله إلا الله، وأني رسول الله] إلَّا بِإِحْدَى ثَلَاثٍ: الثَّيِّبُ الزَّانِي، وَالنَّفْسُ بِالنَّفْسِ، وَالتَّارِكُ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Good words, neighbours and guests",
+    "Buone parole, vicini e ospiti",
+    "القول الحسن والجار والضيف"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him), that the Messenger of Allah (peace and blessings of Allah be upon him) said: Let him who believes in Allah and the Last Day speak good, or keep silent; and let him who believes in Allah and the Last Day be generous to his neighbour; and let him who believes in Allah and the Last Day be generous to his guest. [Al-Bukhari] [Muslim]",
+   "it": "Chi crede in Allah e nell’Ultimo Giorno dica il bene o taccia. Chi crede in Allah e nell’Ultimo Giorno onori il suo vicino. Chi crede in Allah e nell’Ultimo Giorno onori il suo ospite.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ: مَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ، وَمَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Do not become angry",
+    "Non adirarti",
+    "لا تغضب"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him): A man said to the Prophet (peace and blessings of Allah be upon him), “Counsel me,” so he (peace and blessings of Allah be upon him) said, “Do not become angry.” The man repeated [his request for counsel] several times, and [each time] he (peace and blessings of Allah be upon him) said, “Do not become angry.” [Al-Bukhari]",
+   "it": "Un uomo disse al Profeta ﷺ: “Dammi un consiglio”. Egli disse: “Non adirarti”. L’uomo ripeté più volte la richiesta, ed egli disse: “Non adirarti”.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ أَنَّ رَجُلًا قَالَ لِلنَّبِيِّ صلى الله عليه وسلم أَوْصِنِي. قَالَ: لَا تَغْضَبْ، فَرَدَّدَ مِرَارًا، قَالَ: لَا تَغْضَبْ\". [رَوَاهُ الْبُخَارِيُّ]"
+  },
+  {
+   "t": [
+    "Excellence in everything",
+    "L’eccellenza in ogni cosa",
+    "الإحسان في كل شيء"
+   ],
+   "en": "On the authority of Abu Ya’la Shaddad bin Aws (may Allah be pleased with him), that the Messenger of Allah (peace and blessings of Allah be upon him) said: Verily Allah has prescribed ihsan (proficiency, perfection) in all things. So if you kill then kill well; and if you slaughter, then slaughter well. Let each one of you sharpen his blade and let him spare suffering to the animal he slaughters.” [Muslim]",
+   "it": "Allah ha prescritto l’eccellenza in ogni cosa. Se uccidete, fatelo nel modo migliore; se macellate, fatelo nel modo migliore: ognuno affili la lama e risparmi sofferenza all’animale.",
+   "ar": "عَنْ أَبِي يَعْلَى شَدَّادِ بْنِ أَوْسٍ رَضِيَ اللهُ عَنْهُ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ: إنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ، فَإِذَا قَتَلْتُمْ فَأَحْسِنُوا الْقِتْلَةَ، وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذِّبْحَةَ، وَلْيُحِدَّ أَحَدُكُمْ شَفْرَتَهُ، وَلْيُرِحْ ذَبِيحَتَهُ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Follow a bad deed with a good one",
+    "Dopo una cattiva azione, compine una buona",
+    "أتبع السيئة الحسنة"
+   ],
+   "en": "On the authority of Abu Dharr Jundub ibn Junadah, and Abu Abdur-Rahman Muadh bin Jabal (may Allah be pleased with him), that the Messenger of Allah (peace and blessings of Allah be upon him) said: Have taqwa (fear) of Allah wherever you may be, and follow up a bad deed with a good deed which will wipe it out, and behave well towards the people. It was related by at-Tirmidhi, who said it was a hasan (good) hadeeth, and in some copies it is stated to be a hasan saheeh hadeeth",
+   "it": "Temi Allah ovunque tu sia, fai seguire a una cattiva azione una buona che la cancelli, e comportati bene con le persone.",
+   "ar": "عَنْ أَبِي ذَرٍّ جُنْدَبِ بْنِ جُنَادَةَ، وَأَبِي عَبْدِ الرَّحْمَنِ مُعَاذِ بْنِ جَبَلٍ رَضِيَ اللَّهُ عَنْهُمَا، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ: اتَّقِ اللَّهَ حَيْثُمَا كُنْت، وَأَتْبِعْ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقْ النَّاسَ بِخُلُقٍ حَسَنٍ. رَوَاهُ التِّرْمِذِيُّ [رقم:1987] وَقَالَ: حَدِيثٌ حَسَنٌ، وَفِي بَعْضِ النُّسَخِ: حَسَنٌ صَحِيحٌ"
+  },
+  {
+   "t": [
+    "Be mindful of Allah",
+    "Custodisci Allah",
+    "احفظ الله يحفظك"
+   ],
+   "en": "On the authority of Abu Abbas Abdullah bin Abbas (may Allah be pleased with him) who said: One day I was behind the Prophet (peace and blessings of Allah be upon him) [riding on the same mount] and he said, “O young man, I shall teach you some words [of advice]: Be mindful of Allah and Allah will protect you. Be mindful of Allah and you will find Him in front of you. If you ask, then ask Allah [alone]; and if you seek help, then seek help from Allah [alone]. And know that if the nation were to gather together to benefit you with anything, they would not benefit you except with what Allah had already prescribed for you. And if they were to gather together to harm you with anything, they would not harm you except with what Allah had already prescribed against you. The pens have been lifted and the pages have dried.” It was related by at-Tirmidhi, who said it was a good and sound hadeeth. Another narration, other than that of Tirmidhi, reads: Be mindful of Allah, and you will find Him in front of you. Recognize and acknowledge Allah in times of ease and prosperity, and He will remember you in times of adversity. And know that what has passed you by [and you have failed to attain] was not going to befall you, and what has befallen you was not going to pass you by. And know that victory comes with patience, relief with affliction, and hardship with ease",
+   "it": "Ragazzo, ti insegnerò alcune parole: custodisci Allah, ed Egli ti custodirà; custodisci Allah, e Lo troverai davanti a te. Se chiedi, chiedi ad Allah; se cerchi aiuto, cercalo in Allah. Sappi che, se tutta la comunità si riunisse per farti del bene, non potrebbe farti che il bene che Allah ha già scritto per te; e se si riunisse per farti del male, non potrebbe farti che il male che Allah ha già scritto per te. Le penne sono state alzate e le pagine sono asciutte. In un’altra versione: “Riconosci Allah nell’agio ed Egli ti riconoscerà nella difficoltà. Sappi che ciò che ti ha mancato non doveva raggiungerti, e ciò che ti ha raggiunto non doveva mancarti. Sappi che la vittoria viene con la pazienza, il sollievo con l’angoscia, e con la difficoltà viene la facilità”.",
+   "ar": "عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: \"كُنْت خَلْفَ رَسُولِ اللَّهِ صلى الله عليه وسلم يَوْمًا، فَقَالَ: يَا غُلَامِ! إنِّي أُعَلِّمُك كَلِمَاتٍ: احْفَظْ اللَّهَ يَحْفَظْك، احْفَظْ اللَّهَ تَجِدْهُ تُجَاهَك، إذَا سَأَلْت فَاسْأَلْ اللَّهَ، وَإِذَا اسْتَعَنْت فَاسْتَعِنْ بِاَللَّهِ، وَاعْلَمْ أَنَّ الْأُمَّةَ لَوْ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوك بِشَيْءٍ لَمْ يَنْفَعُوك إلَّا بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَك، وَإِنْ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوك بِشَيْءٍ لَمْ يَضُرُّوك إلَّا بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْك؛ رُفِعَتْ الْأَقْلَامُ، وَجَفَّتْ الصُّحُفُ\". رَوَاهُ التِّرْمِذِيُّ [رقم:2516] وَقَالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ. وَفِي رِوَايَةِ غَيْرِ التِّرْمِذِيِّ: \"احْفَظْ اللَّهَ تَجِدْهُ أمامك، تَعَرَّفْ إلَى اللَّهِ فِي الرَّخَاءِ يَعْرِفُك فِي الشِّدَّةِ، وَاعْلَمْ أَنَّ مَا أَخْطَأَك لَمْ يَكُنْ لِيُصِيبَك، وَمَا أَصَابَك لَمْ يَكُنْ لِيُخْطِئَك، وَاعْلَمْ أَنَّ النَّصْرَ مَعَ الصَّبْرِ، وَأَنْ الْفَرَجَ مَعَ الْكَرْبِ، وَأَنَّ مَعَ الْعُسْرِ يُسْرًا"
+  },
+  {
+   "t": [
+    "Modesty",
+    "Il pudore",
+    "الحياء"
+   ],
+   "en": "On the authority of Abu Masood Uqbah bin ’Amr al-Ansaree al-Badree (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Verily, from what was learnt by the people from the speech of the earliest prophecy is: If you feel no shame, then do as you wish.” [Al-Bukhari]",
+   "it": "Tra le parole della prima profezia giunte alla gente c’è: “Se non provi pudore, fa’ ciò che vuoi”.",
+   "ar": "عَنْ أَبِي مَسْعُودٍ عُقْبَةَ بْنِ عَمْرٍو الْأَنْصَارِيِّ الْبَدْرِيِّ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم إنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ الْأُولَى: إذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْت. [رَوَاهُ الْبُخَارِيُّ]"
+  },
+  {
+   "t": [
+    "Believe, then stand firm",
+    "Credi, poi sii saldo",
+    "قل آمنت بالله ثم استقم"
+   ],
+   "en": "On the authority of Abu `Amr — and he is also called Abu `Amrah — Sufyan bin Abdullah ath- Thaqafee (may Allah be pleased with him) who said: I said, \"O Messenger of Allah, tell me something about al-Islam which I can ask of no one but you.\" He (peace and blessings of Allah be upon him) said, \"Say I believe in Allah — and then be steadfast.\" [Muslim]",
+   "it": "Dissi: “Messaggero di Allah, dimmi sull’Islam una parola che non debba chiedere a nessun altro”. Disse: “Di’: credo in Allah, e poi sii saldo”.",
+   "ar": "عَنْ أَبِي عَمْرٍو وَقِيلَ: أَبِي عَمْرَةَ سُفْيَانَ بْنِ عَبْدِ اللَّهِ رَضِيَ اللهُ عَنْهُ قَالَ: قُلْت: يَا رَسُولَ اللَّهِ! قُلْ لِي فِي الْإِسْلَامِ قَوْلًا لَا أَسْأَلُ عَنْهُ أَحَدًا غَيْرَك؛ قَالَ: قُلْ: آمَنْت بِاَللَّهِ ثُمَّ اسْتَقِمْ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "The path to Paradise",
+    "La via per il Paradiso",
+    "طريق الجنة"
+   ],
+   "en": "On the authority of Abu Abdullah Jabir bin Abdullah al-Ansaree (may Allah be pleased with him) that: A man questioned the Messenger of Allah (peace and blessings of Allah be upon him) and said, “Do you think that if I perform the obligatory prayers, fast in Ramadhan, treat as lawful that which is halal, and treat as forbidden that which is haram, and do not increase upon that [in voluntary good deeds], then I shall enter Paradise?” He (peace and blessings of Allah be upon him) replied, “Yes.” [Muslim]",
+   "it": "Un uomo chiese al Messaggero di Allah ﷺ: “Se compio le preghiere obbligatorie, digiuno in Ramadan, considero lecito il lecito e illecito l’illecito, e non aggiungo altro, entrerò in Paradiso?”. Disse: “Sì”.",
+   "ar": "عَنْ أَبِي عَبْدِ اللَّهِ جَابِرِ بْنِ عَبْدِ اللَّهِ الْأَنْصَارِيِّ رَضِيَ اللَّهُ عَنْهُمَا: أَنَّ رَجُلًا سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ: أَرَأَيْت إذَا صَلَّيْت الْمَكْتُوبَاتِ، وَصُمْت رَمَضَانَ، وَأَحْلَلْت الْحَلَالَ، وَحَرَّمْت الْحَرَامَ، وَلَمْ أَزِدْ عَلَى ذَلِكَ شَيْئًا؛ أَأَدْخُلُ الْجَنَّةَ؟ قَالَ: نَعَمْ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Purity is half of faith",
+    "La purezza è metà della fede",
+    "الطهور شطر الإيمان"
+   ],
+   "en": "On the authority of Abu Malik al-Harith bin Asim al-Asharee (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Purity is half of iman (faith). ‘Al-hamdu lillah (praise be to Allah)’ fills the scales, and ‘subhan-Allah (how far is Allah from every imperfection) and ‘Al-hamdulillah (praise be to Allah)’ fill that which is between heaven and earth. And the salah (prayer) is a light, and charity is a proof, and patience is illumination, and the Qur’an is a proof either for you or against you. Every person starts his day as a vendor of his soul, either freeing it or causing its ruin.” [Muslim]",
+   "it": "La purezza è metà della fede. Al-hamdu lillah riempie la bilancia; Subhan Allah e al-hamdu lillah riempiono lo spazio tra il cielo e la terra. La preghiera è luce, l’elemosina è una prova, la pazienza è splendore, e il Corano è un argomento a tuo favore o contro di te. Ognuno esce al mattino e mette in gioco la propria anima: la libera o la rovina.",
+   "ar": "عَنْ أَبِي مَالِكٍ الْحَارِثِ بْنِ عَاصِمٍ الْأَشْعَرِيِّ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم الطَّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلَآنِ -أَوْ: تَمْلَأُ- مَا بَيْنَ السَّمَاءِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَك أَوْ عَلَيْك، كُلُّ النَّاسِ يَغْدُو، فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Do not wrong one another",
+    "Non fatevi torto",
+    "تحريم الظلم"
+   ],
+   "en": "On the authority of Abu Dharr al-Ghifaree (may Allah be pleased with him) from the Prophet (peace and blessings of Allah be upon him) from his Lord, that He said: O My servants! I have forbidden dhulm (oppression) for Myself, and I have made it forbidden amongst you, so do not oppress one another. O My servants, all of you are astray except those whom I have guided, so seek guidance from Me and I shall guide you. O My servants, all of you are hungry except those whom I have fed, so seek food from Me and I shall feed you. O My servants, all of you are naked except those whom I have clothed, so seek clothing from Me and I shall clothe you. O My servants, you commit sins by day and by night, and I forgive all sins, so seek forgiveness from Me and I shall forgive you. O My servants, you will not attain harming Me so as to harm Me, and you will not attain benefiting Me so as to benefit Me. O My servants, if the first of you and the last of you, and the humans of you and the jinn of you, were all as pious as the most pious heart of any individual amongst you, then this would not increase My Kingdom an iota. O My servants, if the first of you and the last of you, and the humans of you and the jinn of you, were all as wicked as the most wicked heart of any individual amongst you, then this would not decrease My Kingdom an iota. O My servants, if the first of you and the last of you, and the humans of you and the jinn of you, were all to stand together in one place and ask of Me, and I were to give everyone what he requested, then that would not decrease what I Possess, except what is decreased of the ocean when a needle is dipped into it. O My servants, it is but your deeds that I account for you, and then recompense you for. So he who finds good, let him praise Allah, and he who finds other than that, let him blame no one but himself. [Muslim]",
+   "it": "Allah dice: “Servi Miei, ho vietato a Me stesso l’ingiustizia e l’ho resa vietata tra voi: non fatevi dunque torto. Servi Miei, siete tutti smarriti tranne chi Io guido: chiedeteMi la guida e vi guiderò. Siete tutti affamati tranne chi Io nutro: chiedeteMi il cibo e vi nutrirò. Siete tutti nudi tranne chi Io vesto: chiedeteMi vesti e vi vestirò. Servi Miei, sbagliate notte e giorno, e Io perdono tutti i peccati: chiedeteMi perdono e vi perdonerò. Non potete recarMi danno né beneficio. Se il primo e l’ultimo di voi, umani e jinn, fossero devoti come il cuore più devoto tra voi, nulla aggiungerebbe al Mio regno; se fossero malvagi come il cuore più malvagio, nulla ne toglierebbe. Se tutti si radunassero in un solo luogo e Mi chiedessero, e dessi a ciascuno ciò che chiede, ciò diminuirebbe quanto possiedo non più di quanto un ago toglie al mare quando vi è immerso. Servi Miei, sono solo le vostre azioni che conto per voi e di cui poi vi ripago. Chi trova del bene lodi Allah; chi trova altro non biasimi che sé stesso”.",
+   "ar": "عَنْ أَبِي ذَرٍّ الْغِفَارِيِّ رَضِيَ اللهُ عَنْهُ عَنْ النَّبِيِّ صلى الله عليه وسلم فِيمَا يَرْوِيهِ عَنْ رَبِّهِ تَبَارَكَ وَتَعَالَى، أَنَّهُ قَالَ: يَا عِبَادِي: إنِّي حَرَّمْت الظُّلْمَ عَلَى نَفْسِي، وَجَعَلْته بَيْنَكُمْ مُحَرَّمًا؛ فَلَا تَظَالَمُوا. يَا عِبَادِي! كُلُّكُمْ ضَالٌّ إلَّا مَنْ هَدَيْته، فَاسْتَهْدُونِي أَهْدِكُمْ. يَا عِبَادِي! كُلُّكُمْ جَائِعٌ إلَّا مَنْ أَطْعَمْته، فَاسْتَطْعِمُونِي أُطْعِمْكُمْ. يَا عِبَادِي! كُلُّكُمْ عَارٍ إلَّا مَنْ كَسَوْته، فَاسْتَكْسُونِي أَكْسُكُمْ. يَا عِبَادِي! إنَّكُمْ تُخْطِئُونَ بِاللَّيْلِ وَالنَّهَارِ، وَأَنَا أَغْفِرُ الذُّنُوبَ جَمِيعًا؛ فَاسْتَغْفِرُونِي أَغْفِرْ لَكُمْ. يَا عِبَادِي! إنَّكُمْ لَنْ تَبْلُغُوا ضُرِّي فَتَضُرُّونِي، وَلَنْ تَبْلُغُوا نَفْعِي فَتَنْفَعُونِي. يَا عِبَادِي! لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ كَانُوا عَلَى أَتْقَى قَلْبِ رَجُلٍ وَاحِدٍ مِنْكُمْ، مَا زَادَ ذَلِكَ فِي مُلْكِي شَيْئًا. يَا عِبَادِي! لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ كَانُوا عَلَى أَفْجَرِ قَلْبِ رَجُلٍ وَاحِدٍ مِنْكُمْ، مَا نَقَصَ ذَلِكَ مِنْ مُلْكِي شَيْئًا. يَا عِبَادِي! لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ قَامُوا فِي صَعِيدٍ وَاحِدٍ، فَسَأَلُونِي، فَأَعْطَيْت كُلَّ وَاحِدٍ مَسْأَلَته، مَا نَقَصَ ذَلِكَ مِمَّا عِنْدِي إلَّا كَمَا يَنْقُصُ الْمِخْيَطُ إذَا أُدْخِلَ الْبَحْرَ. يَا عِبَادِي! إنَّمَا هِيَ أَعْمَالُكُمْ أُحْصِيهَا لَكُمْ، ثُمَّ أُوَفِّيكُمْ إيَّاهَا؛ فَمَنْ وَجَدَ خَيْرًا فَلْيَحْمَدْ اللَّهَ، وَمَنْ وَجَدَ غَيْرَ ذَلِكَ فَلَا يَلُومَن إلَّا نَفْسَهُ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Every good deed is charity",
+    "Ogni bene è elemosina",
+    "كل معروف صدقة"
+   ],
+   "en": "Also on the authority of Abu Dharr (may Allah be pleased with him): Some people from amongst the Companions of the Messenger of Allah (peace and blessings of Allah be upon him) said to the Prophet (peace and blessings of Allah be upon him), \"O Messenger of Allah, the affluent have made off with the rewards; they pray as we pray, they fast as we fast, and they give [much] in charity by virtue of their wealth.\" He (peace and blessings of Allah be upon him) said, \"Has not Allah made things for you to give in charity? Truly every tasbeehah [saying: 'subhan-Allah'] is a charity, and every takbeerah [saying: 'Allahu akbar'] is a charity, and every tahmeedah [saying: 'al-hamdu lillah'] is a charity, and every tahleelah [saying: 'laa ilaha illAllah'] is a charity. And commanding the good is a charity, and forbidding an evil is a charity, and in the bud`i [sexual act] of each one of you there is a charity.\" They said, \"O Messenger of Allah, when one of us fulfils his carnal desire will he have some reward for that?\" He (peace and blessings of Allah be upon him) said, \"Do you not see that if he were to act upon it [his desire] in an unlawful manner then he would be deserving of punishment? Likewise, if he were to act upon it in a lawful manner then he will be deserving of a reward.\" [Muslim]",
+   "it": "Alcuni Compagni dissero: “Messaggero di Allah, i ricchi si sono presi le ricompense: pregano come noi, digiunano come noi e danno in elemosina ciò che avanza loro”. Disse: “Allah non ha dato anche a voi di che fare elemosina? Ogni Subhan Allah è un’elemosina, ogni Allahu akbar è un’elemosina, ogni al-hamdu lillah è un’elemosina, ogni la ilaha illa Allah è un’elemosina, ordinare il bene è un’elemosina, vietare il male è un’elemosina, e anche nell’intimità con il proprio coniuge c’è un’elemosina”. Chiesero: “Uno di noi soddisfa il suo desiderio e ne ha una ricompensa?”. Disse: “Se lo facesse in modo illecito, non avrebbe un peccato? Così, se lo fa in modo lecito, ha una ricompensa”.",
+   "ar": "عَنْ أَبِي ذَرٍّ رَضِيَ اللهُ عَنْهُ أَيْضًا، أَنَّ نَاسًا مِنْ أَصْحَابِ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالُوا لِلنَّبِيِّ صلى الله عليه وسلم يَا رَسُولَ اللَّهِ ذَهَبَ أَهْلُ الدُّثُورِ بِالْأُجُورِ؛ يُصَلُّونَ كَمَا نُصَلِّي، وَيَصُومُونَ كَمَا نَصُومُ، وَيَتَصَدَّقُونَ بِفُضُولِ أَمْوَالِهِمْ. قَالَ: أَوَلَيْسَ قَدْ جَعَلَ اللَّهُ لَكُمْ مَا تَصَّدَّقُونَ؟ إنَّ بِكُلِّ تَسْبِيحَةٍ صَدَقَةً، وَكُلِّ تَكْبِيرَةٍ صَدَقَةً، وَكُلِّ تَحْمِيدَةٍ صَدَقَةً، وَكُلِّ تَهْلِيلَةٍ صَدَقَةً، وَأَمْرٌ بِمَعْرُوفٍ صَدَقَةٌ، وَنَهْيٌ عَنْ مُنْكَرٍ صَدَقَةٌ، وَفِي بُضْعِ أَحَدِكُمْ صَدَقَةٌ. قَالُوا: يَا رَسُولَ اللَّهِ أَيَأْتِي أَحَدُنَا شَهْوَتَهُ وَيَكُونُ لَهُ فِيهَا أَجْرٌ؟ قَالَ: أَرَأَيْتُمْ لَوْ وَضَعَهَا فِي حَرَامٍ أَكَانَ عَلَيْهِ وِزْرٌ؟ فَكَذَلِكَ إذَا وَضَعَهَا فِي الْحَلَالِ، كَانَ لَهُ أَجْرٌ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Charity for every joint",
+    "Un’elemosina per ogni articolazione",
+    "على كل سلامى صدقة"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Every joint of a person must perform a charity each day that the sun rises: to judge justly between two people is a charity. To help a man with his mount, lifting him onto it or hoisting up his belongings onto it, is a charity. And the good word is a charity. And every step that you take towards the prayer is a charity, and removing a harmful object from the road is a charity.” [Al-Bukhari] [Muslim]",
+   "it": "Per ogni articolazione del corpo c’è un’elemosina da fare ogni giorno in cui sorge il sole: essere giusto tra due persone è un’elemosina; aiutare qualcuno a salire sulla sua cavalcatura o a caricarvi le sue cose è un’elemosina; la buona parola è un’elemosina; ogni passo verso la preghiera è un’elemosina; togliere un ostacolo dalla strada è un’elemosina.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم كُلُّ سُلَامَى مِنْ النَّاسِ عَلَيْهِ صَدَقَةٌ، كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ تَعْدِلُ بَيْنَ اثْنَيْنِ صَدَقَةٌ، وَتُعِينُ الرَّجُلَ فِي دَابَّتِهِ فَتَحْمِلُهُ عَلَيْهَا أَوْ تَرْفَعُ لَهُ عَلَيْهَا مَتَاعَهُ صَدَقَةٌ، وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَبِكُلِّ خُطْوَةٍ تَمْشِيهَا إلَى الصَّلَاةِ صَدَقَةٌ، وَتُمِيطُ الْأَذَى عَنْ الطَّرِيقِ صَدَقَةٌ. [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Righteousness and wrong",
+    "La bontà e il peccato",
+    "البر والإثم"
+   ],
+   "en": "On the authority of an-Nawas bin Sam’an (may Allah be pleased with him), that the Prophet (peace and blessings of Allah be upon him) said: Righteousness is in good character, and wrongdoing is that which wavers in your soul, and which you dislike people finding out about. [Muslim] And on the authority of Wabisah bin Ma’bad (may Allah be pleased with him) who said: I came to the Messenger of Allah (peace and blessings of Allah be upon him) and he (peace and blessings of Allah be upon him) said, “You have come to ask about righteousness.” I said, “Yes.” He (peace and blessings of Allah be upon him) said, “Consult your heart. Righteousness is that about which the soul feels at ease and the heart feels tranquil. And wrongdoing is that which wavers in the soul and causes uneasiness in the breast, even though people have repeatedly given their legal opinion [in its favour].” A good hadeeth transmitted from the musnads of the two imams, Ahmed bin Hambal and Al- Darimi, with a good chain of authorities",
+   "it": "La bontà è il buon carattere, e il peccato è ciò che ti agita dentro e che non vorresti che la gente sapesse. In un’altra versione: “Consulta il tuo cuore. La bontà è ciò in cui l’anima e il cuore trovano pace; il peccato è ciò che agita l’anima ed esita nel petto, anche se la gente ti dà più volte un parere favorevole”.",
+   "ar": "عَنْ النَّوَّاسِ بْنِ سَمْعَانَ رَضِيَ اللهُ عَنْهُ عَنْ النَّبِيِّ صلى الله عليه وسلم قَالَ: \"الْبِرُّ حُسْنُ الْخُلُقِ، وَالْإِثْمُ مَا حَاكَ فِي صَدْرِك، وَكَرِهْت أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ\" رَوَاهُ مُسْلِمٌ [رَوَاهُ مُسْلِمٌ]. وَعَنْ وَابِصَةَ بْنِ مَعْبَدٍ رَضِيَ اللهُ عَنْهُ قَالَ: أَتَيْت رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ: \"جِئْتَ تَسْأَلُ عَنْ الْبِرِّ؟ قُلْت: نَعَمْ. فقَالَ: استفت قلبك، الْبِرُّ مَا اطْمَأَنَّتْ إلَيْهِ النَّفْسُ، وَاطْمَأَنَّ إلَيْهِ الْقَلْبُ، وَالْإِثْمُ مَا حَاكَ فِي النَّفْسِ وَتَرَدَّدَ فِي الصَّدْرِ، وَإِنْ أَفْتَاك النَّاسُ وَأَفْتَوْك\". حَدِيثٌ حَسَنٌ، رَوَيْنَاهُ في مُسْنَدَي الْإِمَامَيْنِ أَحْمَدَ بْنِ حَنْبَلٍ [رقم:4/227]، وَالدَّارِمِيّ [2/246] بِإِسْنَادٍ حَسَنٍ"
+  },
+  {
+   "t": [
+    "Hold to the Sunnah",
+    "Attenetevi alla Sunnah",
+    "لزوم السنة"
+   ],
+   "en": "On the authority of Abu Najeeh al-’Irbaad ibn Saariyah (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) gave us a sermon by which our hearts were filled with fear and tears came to our eyes. So we said, “O Messenger of Allah! It is as though this is a farewell sermon, so counsel us.” He (peace and blessings of Allah be upon him) said, “I counsel you to have taqwa (fear) of Allah, and to listen and obey [your leader], even if a slave were to become your ameer. Verily he among you who lives long will see great controversy, so you must keep to my Sunnah and to the Sunnah of the Khulafa ar-Rashideen (the rightly guided caliphs), those who guide to the right way. Cling to it stubbornly [literally: with your molar teeth]. Beware of newly invented matters [in the religion], for verily every bidah (innovation) is misguidance.” [Abu Dawud] It was related by at-Tirmidhi, who said that it was a good and sound hadeeth",
+   "it": "Il Messaggero di Allah ﷺ ci fece un sermone che riempì i cuori di timore e gli occhi di lacrime. Dicemmo: “Sembra un sermone d’addio: consigliaci”. Disse: “Vi raccomando il timore di Allah, e di ascoltare e obbedire anche se vi guida uno schiavo. Chi di voi vivrà vedrà molti contrasti. Attenetevi alla mia Sunnah e a quella dei califfi ben guidati: stringetela con i denti. E guardatevi dalle novità nella religione, perché ogni innovazione è uno smarrimento”.",
+   "ar": "عَنْ أَبِي نَجِيحٍ الْعِرْبَاضِ بْنِ سَارِيَةَ رَضِيَ اللهُ عَنْهُ قَالَ: وَعَظَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم مَوْعِظَةً وَجِلَتْ مِنْهَا الْقُلُوبُ، وَذَرَفَتْ مِنْهَا الْعُيُونُ، فَقُلْنَا: يَا رَسُولَ اللَّهِ! كَأَنَّهَا مَوْعِظَةُ مُوَدِّعٍ فَأَوْصِنَا، قَالَ: أُوصِيكُمْ بِتَقْوَى اللَّهِ، وَالسَّمْعِ وَالطَّاعَةِ وَإِنْ تَأَمَّرَ عَلَيْكُمْ عَبْدٌ، فَإِنَّهُ مَنْ يَعِشْ مِنْكُمْ فَسَيَرَى اخْتِلَافًا كَثِيرًا، فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيينَ، عَضُّوا عَلَيْهَا بِالنَّوَاجِذِ، وَإِيَّاكُمْ وَمُحْدَثَاتِ الْأُمُورِ؛ فَإِنَّ كُلَّ بِدْعَةٍ ضَلَالَةٌ. [رَوَاهُ أَبُو دَاوُدَ]، وَاَلتِّرْمِذِيُّ [رقم:266] وَقَالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ"
+  },
+  {
+   "t": [
+    "The doors of good",
+    "Le porte del bene",
+    "أبواب الخير"
+   ],
+   "en": "On the authority of Muadh bin Jabal (may Allah be pleased with him) who said: I said, “O Messenger of Allah, tell me of an act which will take me into Paradise and will keep me away from the Hellfire.” He (peace and blessings of Allah be upon him) said, “You have asked me about a great matter, yet it is easy for him for whom Allah makes it easy: worship Allah, without associating any partners with Him; establish the prayer; pay the zakat; fast in Ramadhan; and make the pilgrimage to the House.” Then he (peace and blessings of Allah be upon him) said, “Shall I not guide you towards the means of goodness? Fasting is a shield; charity wipes away sin as water extinguishes fire; and the praying of a man in the depths of the night.” Then he (peace and blessings of Allah be upon him) recited: “[Those] who forsake their beds, to invoke their Lord in fear and hope, and they spend (charity in Allah’s cause) out of what We have bestowed on them. No person knows what is kept hidden for them of joy as a reward for what they used to do.” [as-Sajdah, 16-17] Then he (peace and blessings of Allah be upon him) said, “Shall I not inform you of the head of the matter, its pillar and its peak?” I said, “Yes, O Messenger of Allah.” He (peace and blessings of Allah be upon him) said, “The head of the matter is Islam, its pillar is the prayer and its peak is jihad.” Then he (peace and blessings of Allah be upon him) said, “Shall I not tell you of the foundation of all of that?” I said, “Yes, O Messenger of Allah.” So he took hold of his tongue and said, “Restrain this.” I said, “O Prophet (ﷺ) of Allah, will we be taken to account for what we say with it?” He (peace and blessings of Allah be upon him) said, “May your mother be bereaved of you, O Muadh! Is there anything that throws people into the Hellfire upon their faces — or: on their noses — except the harvests of their tongues?” It was related by at-Tirmidhi, who said it was a good and sound hadeeth",
+   "it": "Mu‘adh chiese: “Dimmi un’azione che mi faccia entrare in Paradiso e mi allontani dal Fuoco”. Disse: “Hai chiesto una cosa grande, ma facile per chi Allah la rende facile: adora Allah senza associarGli nulla, compi la preghiera, versa la zakat, digiuna in Ramadan e fa’ il pellegrinaggio alla Casa”. Poi: “Vuoi che ti indichi le porte del bene? Il digiuno è uno scudo, l’elemosina spegne il peccato come l’acqua spegne il fuoco, e la preghiera nel cuore della notte”. E recitò i versetti 32:16-17. Poi: “Il capo di tutto è l’Islam, il suo pilastro è la preghiera e la sua vetta è il jihad”. Infine si prese la lingua e disse: “Trattieni questa”. Mu‘adh chiese: “Saremo ritenuti responsabili di ciò che diciamo?”. Disse: “Che cos’altro getta la gente nel Fuoco, sul volto, se non il raccolto delle loro lingue?”.",
+   "ar": "عَنْ مُعَاذِ بْنِ جَبَلٍ رَضِيَ اللهُ عَنْهُ قَالَ: قُلْت يَا رَسُولَ اللَّهِ! أَخْبِرْنِي بِعَمَلٍ يُدْخِلُنِي الْجَنَّةَ وَيُبَاعِدْنِي مِنْ النَّارِ، قَالَ: \"لَقَدْ سَأَلْت عَنْ عَظِيمٍ، وَإِنَّهُ لَيَسِيرٌ عَلَى مَنْ يَسَّرَهُ اللَّهُ عَلَيْهِ: تَعْبُدُ اللَّهَ لَا تُشْرِكْ بِهِ شَيْئًا، وَتُقِيمُ الصَّلَاةَ، وَتُؤْتِي الزَّكَاةَ، وَتَصُومُ رَمَضَانَ، وَتَحُجُّ الْبَيْتَ، ثُمَّ قَالَ: أَلَا أَدُلُّك عَلَى أَبْوَابِ الْخَيْرِ؟ الصَّوْمُ جُنَّةٌ، وَالصَّدَقَةُ تُطْفِئُ الْخَطِيئَةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ، وَصَلَاةُ الرَّجُلِ فِي جَوْفِ اللَّيْلِ، ثُمَّ تَلَا: \" تَتَجَافَى جُنُوبُهُمْ عَنِ الْمَضَاجِعِ \" حَتَّى بَلَغَ \"يَعْمَلُونَ\"،[ 32 سورة السجدة / الأيتان : 16 و 17 ] ثُمَّ قَالَ: أَلَا أُخْبِرُك بِرَأْسِ الْأَمْرِ وَعَمُودِهِ وَذُرْوَةِ سَنَامِهِ؟ قُلْت: بَلَى يَا رَسُولَ اللَّهِ. قَالَ: رَأْسُ الْأَمْرِ الْإِسْلَامُ، وَعَمُودُهُ الصَّلَاةُ، وَذُرْوَةُ سَنَامِهِ الْجِهَادُ، ثُمَّ قَالَ: أَلَا أُخْبِرُك بِمَلَاكِ ذَلِكَ كُلِّهِ؟ فقُلْت: بَلَى يَا رَسُولَ اللَّهِ ! فَأَخَذَ بِلِسَانِهِ وَقَالَ: كُفَّ عَلَيْك هَذَا. قُلْت: يَا نَبِيَّ اللَّهِ وَإِنَّا لَمُؤَاخَذُونَ بِمَا نَتَكَلَّمُ بِهِ؟ فَقَالَ: ثَكِلَتْك أُمُّك وَهَلْ يَكُبُّ النَّاسَ عَلَى وُجُوهِهِمْ -أَوْ قَالَ عَلَى مَنَاخِرِهِمْ- إلَّا حَصَائِدُ أَلْسِنَتِهِمْ؟!\". رَوَاهُ التِّرْمِذِيُّ [رقم:2616] وَقَالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ"
+  },
+  {
+   "t": [
+    "Limits set out of mercy",
+    "Limiti posti per misericordia",
+    "حدود الله ورحمته"
+   ],
+   "en": "On the authority of Abu Tha’labah al-Kushanee — Jurthoom bin Nashir (may Allah be pleased with him) — that the Messenger of Allah (peace and blessings of Allah be upon him) said: Verily Allah ta’ala has laid down religious obligations (fara’id), so do not neglect them; and He has set limits, so do not overstep them; and He has forbidden some things, so do not violate them; and He has remained silent about some things, out of compassion for you, not forgetfulness — so do not seek after them. A hasan hadeeth narrated by ad-Daraqutnee and others",
+   "it": "Allah ha prescritto degli obblighi, non trascurateli; ha posto dei limiti, non oltrepassateli; ha vietato alcune cose, non violatele; e su altre ha taciuto per misericordia verso di voi, non per dimenticanza: non andate a cercarle.",
+   "ar": "عَنْ أَبِي ثَعْلَبَةَ الْخُشَنِيِّ جُرْثُومِ بن نَاشِر رَضِيَ اللهُ عَنْهُ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَال: \"إنَّ اللَّهَ تَعَالَى فَرَضَ فَرَائِضَ فَلَا تُضَيِّعُوهَا، وَحَدَّ حُدُودًا فَلَا تَعْتَدُوهَا، وَحَرَّمَ أَشْيَاءَ فَلَا تَنْتَهِكُوهَا، وَسَكَتَ عَنْ أَشْيَاءَ رَحْمَةً لَكُمْ غَيْرَ نِسْيَانٍ فَلَا تَبْحَثُوا عَنْهَا\". حَدِيثٌ حَسَنٌ، رَوَاهُ الدَّارَقُطْنِيّ ْ\"في سننه\" [4/184]، وَغَيْرُهُ"
+  },
+  {
+   "t": [
+    "Loved by Allah and by people",
+    "Amati da Allah e dalla gente",
+    "الزهد"
+   ],
+   "en": "On the authority of Abu al-’Abbas Sahl bin Sa’ad as-Sa’idee (may Allah be pleased with him) who said: A man came to the Prophet (peace and blessings of Allah be upon him) and said, “O Messenger of Allah, direct me to an act which, if I do it, [will cause] Allah to love me and the people to love me.” So he (peace and blessings of Allah be upon him) said, “Renounce the world and Allah will love you, and renounce what the people possess and the people will love you.” A hasan hadeeth related by Ibn Majah and others with good chains of authorities",
+   "it": "Un uomo disse: “Messaggero di Allah, indicami un’azione per cui Allah mi ami e la gente mi ami”. Disse: “Distaccati da questo mondo e Allah ti amerà; distaccati da ciò che possiede la gente e la gente ti amerà”.",
+   "ar": "عَنْ أَبِي الْعَبَّاسِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيّ رَضِيَ اللهُ عَنْهُ قَالَ: جَاءَ رَجُلٌ إلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ: يَا رَسُولَ اللهِ! دُلَّنِي عَلَى عَمَلٍ إذَا عَمِلْتُهُ أَحَبَّنِي اللهُ وَأَحَبَّنِي النَّاسُ؛ فَقَالَ: ازْهَدْ فِي الدُّنْيَا يُحِبَّك اللهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ يُحِبَّك النَّاسُ. حديث حسن، رَوَاهُ ابْنُ مَاجَهْ [رقم:4102]، وَغَيْرُهُ بِأَسَانِيدَ حَسَنَةٍ"
+  },
+  {
+   "t": [
+    "No harm",
+    "Nessun danno",
+    "لا ضرر ولا ضرار"
+   ],
+   "en": "On the authority of Abu Sa’eed al-Khudree (may Allah be pleased with him), that the Messenger of Allah (peace and blessings of Allah be upon him) said: There should be neither harming (darar) nor reciprocating harm (dirar). A hasan hadeeth related by Ibn Majah, ad-Daraqutnee and others as a musnad hadeeth. It was also related by Malik in al-Muwatta in mursal form from Amr bin Yahya, from his father from the Prophet (peace and blessings of Allah be upon him), but leaving Abu Sa’eed from the chain. And it has other chains of narrations that strengthen one another",
+   "it": "Non si deve recare danno né ricambiare un danno con un altro.",
+   "ar": "عَنْ أَبِي سَعِيدٍ سَعْدِ بْنِ مَالِكِ بْنِ سِنَانٍ الْخُدْرِيّ رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ: \" لَا ضَرَرَ وَلَا ضِرَارَ\". حَدِيثٌ حَسَنٌ، رَوَاهُ ابْنُ مَاجَهْ [راجع رقم:2341]، وَالدَّارَقُطْنِيّ [رقم:4/228]، وَغَيْرُهُمَا مُسْنَدًا. وَرَوَاهُ مَالِكٌ [2/746] فِي \"الْمُوَطَّإِ\" عَنْ عَمْرِو بْنِ يَحْيَى عَنْ أَبِيهِ عَنْ النَّبِيِّ صلى الله عليه وسلم مُرْسَلًا، فَأَسْقَطَ أَبَا سَعِيدٍ، وَلَهُ طُرُقٌ يُقَوِّي بَعْضُهَا بَعْضًا"
+  },
+  {
+   "t": [
+    "Proof before claims",
+    "Le prove prima delle accuse",
+    "البينة على المدعي"
+   ],
+   "en": "On the authority of Ibn Abbas (may Allah be pleased with him), that the Messenger of Allah (peace and blessings of Allah be upon him) said: Were people to be given everything that they claimed, men would [unjustly] claim the wealth and lives of [other] people. But, the onus of proof is upon the claimant, and the taking of an oath is upon him who denies. A hasan hadeeth narrated by al-Baihaqee and others in this form, and part of it is in the two Saheehs",
+   "it": "Se alla gente fosse dato tutto ciò che pretende, alcuni reclamerebbero i beni e la vita di altri. Ma l’onere della prova spetta a chi accusa, e il giuramento a chi nega.",
+   "ar": "عَنْ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ: \"لَوْ يُعْطَى النَّاسُ بِدَعْوَاهُمْ لَادَّعَى رِجَالٌ أَمْوَالَ قَوْمٍ وَدِمَاءَهُمْ، لَكِنَّ الْبَيِّنَةَ عَلَى الْمُدَّعِي، وَالْيَمِينَ عَلَى مَنْ أَنْكَرَ\". حَدِيثٌ حَسَنٌ، رَوَاهُ الْبَيْهَقِيّ [في\"السنن\" 10/252]، وَغَيْرُهُ هَكَذَا، وَبَعْضُهُ فِي \"الصَّحِيحَيْنِ"
+  },
+  {
+   "t": [
+    "Changing what is wrong",
+    "Cambiare ciò che è sbagliato",
+    "تغيير المنكر"
+   ],
+   "en": "On the authority of Abu Sa`eed al-Khudree (may Allah be pleased with him) who said: I heard the Messenger of Allah (ﷺ) say, “Whosoever of you sees an evil, let him change it with his hand; and if he is not able to do so, then [let him change it] with his tongue; and if he is not able to do so, then with his heart — and that is the weakest of faith.” [Muslim]",
+   "it": "Chi di voi vede un male lo cambi con la mano; se non può, con la lingua; se non può, con il cuore: e questo è il grado più debole della fede.",
+   "ar": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيّ رَضِيَ اللهُ عَنْهُ قَالَ سَمِعْت رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Be brothers and sisters",
+    "Siate fratelli",
+    "وكونوا عباد الله إخوانًا"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Do not envy one another, and do not inflate prices for one another, and do not hate one another, and do not turn away from one another, and do not undercut one another in trade, but [rather] be slaves of Allah and brothers [amongst yourselves]. A Muslim is the brother of a Muslim: he does not oppress him, nor does he fail him, nor does he lie to him, nor does he hold him in contempt. Taqwa (piety) is right here [and he pointed to his chest three times]. It is evil enough for a man to hold his brother Muslim in contempt. The whole of a Muslim is inviolable for another Muslim: his blood, his property, and his honour.” [Muslim]",
+   "it": "Non invidiatevi, non gonfiate i prezzi a danno altrui, non odiatevi, non voltatevi le spalle e non intromettetevi nelle vendite altrui; siate, servi di Allah, fratelli. Il musulmano è fratello del musulmano: non gli fa torto, non lo abbandona, non gli mente e non lo disprezza. La devozione è qui (e indicò tre volte il petto). È già un gran male disprezzare il proprio fratello. Tutto del musulmano è inviolabile per il musulmano: la vita, i beni e l’onore.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَا تَحَاسَدُوا، وَلَا تَنَاجَشُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَلَا يَبِعْ بَعْضُكُمْ عَلَى بَيْعِ بَعْضٍ، وَكُونُوا عِبَادَ اللَّهِ إخْوَانًا، الْمُسْلِمُ أَخُو الْمُسْلِمِ، لَا يَظْلِمُهُ، وَلَا يَخْذُلُهُ، وَلَا يَكْذِبُهُ، وَلَا يَحْقِرُهُ، التَّقْوَى هَاهُنَا، وَيُشِيرُ إلَى صَدْرِهِ ثَلَاثَ مَرَّاتٍ، بِحَسْبِ امْرِئٍ مِنْ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ، كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ: دَمُهُ وَمَالُهُ وَعِرْضُهُ. [رَوَاهُ مُسْلِمٌ]"
+  },
+  {
+   "t": [
+    "Relieve someone’s hardship",
+    "Alleviare la difficoltà altrui",
+    "من نفّس عن مؤمن كربة"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him), that the Prophet (peace and blessings of Allah be upon him) said: Whoever removes a worldly grief from a believer, Allah will remove from him one of the griefs of the Day of Resurrection. And whoever alleviates the need of a needy person, Allah will alleviate his needs in this world and the Hereafter. Whoever shields [or hides the misdeeds of] a Muslim, Allah will shield him in this world and the Hereafter. And Allah will aid His slave so long as he aids his brother. And whoever follows a path to seek knowledge therein, Allah will make easy for him a path to Paradise. No people gather together in one of the Houses of Allah, reciting the Book of Allah and studying it among themselves, except that sakeenah (tranquility) descends upon them, and mercy envelops them, and the angels surround them, and Allah mentions them amongst those who are with Him. And whoever is slowed down by his actions, will not be hastened forward by his lineage. Related by [Muslim] in these words",
+   "it": "Chi allevia a un credente un’angoscia di questo mondo, Allah gliene allevierà una nel Giorno della Resurrezione. Chi facilita le cose a chi è in difficoltà, Allah gliele faciliterà in questo mondo e nell’Aldilà. Chi copre le colpe di un musulmano, Allah coprirà le sue in questo mondo e nell’Aldilà. Allah aiuta il servo finché il servo aiuta suo fratello. Chi percorre una via in cerca di conoscenza, Allah gli facilita una via per il Paradiso. Ogni volta che delle persone si riuniscono in una casa di Allah per recitare e studiare insieme il Suo Libro, scende su di loro la serenità, la misericordia le avvolge, gli angeli le circondano e Allah le menziona presso di Sé. Chi è rallentato dalle proprie azioni non sarà spinto avanti dalla sua stirpe.",
+   "ar": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ عَنْ النَّبِيِّ صلى الله عليه وسلم قَالَ: مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ، يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالْآخِرَةِ، وَمَنْ سَتَرَ مُسْلِما سَتَرَهُ اللهُ فِي الدُّنْيَا وَالْآخِرَةِ، وَاَللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ، وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إلَى الْجَنَّةِ، وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ، وَيَتَدَارَسُونَهُ فِيمَا بَيْنَهُمْ؛ إلَّا نَزَلَتْ عَلَيْهِمْ السَّكِينَةُ، وَغَشِيَتْهُمْ الرَّحْمَةُ، وَ حَفَّتهُمُ المَلاَئِكَة، وَذَكَرَهُمْ اللَّهُ فِيمَنْ عِنْدَهُ، وَمَنْ أَبَطْأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ. [رَوَاهُ مُسْلِمٌ] بهذا اللفظ"
+  },
+  {
+   "t": [
+    "How deeds are written",
+    "Come sono scritte le azioni",
+    "كتابة الحسنات والسيئات"
+   ],
+   "en": "On the authority of Ibn Abbas (may Allah be pleased with him), from the Messenger of Allah (peace and blessings of Allah be upon him), from what he has related from his Lord: Verily Allah ta’ala has written down the good deeds and the evil deeds, and then explained it [by saying]: “Whosoever intended to perform a good deed, but did not do it, then Allah writes it down with Himself as a complete good deed. And if he intended to perform it and then did perform it, then Allah writes it down with Himself as from ten good deeds up to seven hundred times, up to many times multiplied. And if he intended to perform an evil deed, but did not do it, then Allah writes it down with Himself as a complete good deed. And if he intended it [i.e., the evil deed] and then performed it, then Allah writes it down as one evil deed.” [Al-Bukhari] [Muslim]",
+   "it": "Allah ha scritto le buone e le cattive azioni e le ha rese chiare. Chi intende una buona azione e non la compie, Allah la scrive presso di Sé come una buona azione completa; se la intende e la compie, la scrive da dieci fino a settecento volte e molto di più. Chi intende una cattiva azione e non la compie, Allah la scrive come una buona azione completa; se la intende e la compie, la scrive come una sola cattiva azione.",
+   "ar": "عَنْ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم فِيمَا يَرْوِيهِ عَنْ رَبِّهِ تَبَارَكَ وَتَعَالَى، قَالَ: \"إنَّ اللَّهَ كَتَبَ الْحَسَنَاتِ وَالسَّيِّئَاتِ، ثُمَّ بَيَّنَ ذَلِكَ، فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً، وَإِنْ هَمَّ بِهَا فَعَمِلَهَا كَتَبَهَا اللَّهُ عِنْدَهُ عَشْرَ حَسَنَاتٍ إلَى سَبْعِمِائَةِ ضِعْفٍ إلَى أَضْعَافٍ كَثِيرَةٍ، وَإِنْ هَمَّ بِسَيِّئَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً، وَإِنْ هَمَّ بِهَا فَعَمِلَهَا كَتَبَهَا اللَّهُ سَيِّئَةً وَاحِدَةً\". [رَوَاهُ الْبُخَارِيُّ]، [وَمُسْلِمٌ]، في \"صحيحيهما\" بهذه الحروف"
+  },
+  {
+   "t": [
+    "Drawing near to Allah",
+    "Avvicinarsi ad Allah",
+    "التقرب إلى الله"
+   ],
+   "en": "On the authority of Abu Hurayrah (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Verily Allah ta’ala has said: ‘Whosoever shows enmity to a wali (friend) of Mine, then I have declared war against him. And My servant does not draw near to Me with anything more loved to Me than the religious duties I have obligated upon him. And My servant continues to draw near to me with nafil (supererogatory) deeds until I Love him. When I Love him, I am his hearing with which he hears, and his sight with which he sees, and his hand with which he strikes, and his foot with which he walks. Were he to ask [something] of Me, I would surely give it to him; and were he to seek refuge with Me, I would surely grant him refuge.’ ” [Al-Bukhari]",
+   "it": "Allah dice: “A chi è nemico di un Mio amico Io dichiaro guerra. Il Mio servo non si avvicina a Me con nulla che Io ami più di ciò che gli ho reso obbligatorio, e continua ad avvicinarsi a Me con le opere volontarie finché lo amo. Quando lo amo, sono l’udito con cui ode, la vista con cui vede, la mano con cui afferra e il piede con cui cammina. Se Mi chiede, gli do; se cerca rifugio in Me, lo proteggo”.",
+   "ar": "عَنْ أَبِي هُرَيْرَة رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُول اللَّهِ صلى الله عليه وسلم إنَّ اللَّهَ تَعَالَى قَالَ: مَنْ عَادَى لِي وَلِيًّا فَقْد آذَنْتهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إلَيَّ مِمَّا افْتَرَضْتُهُ عَلَيْهِ، وَلَا يَزَالُ عَبْدِي يَتَقَرَّبُ إلَيَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْت سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطِشُ بِهَا، وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَلَئِنْ سَأَلَنِي لَأُعْطِيَنَّهُ، وَلَئِنْ اسْتَعَاذَنِي لَأُعِيذَنَّهُ. [رَوَاهُ الْبُخَارِيُّ]"
+  },
+  {
+   "t": [
+    "Mistakes and forgetting",
+    "Errore e dimenticanza",
+    "رفع الحرج"
+   ],
+   "en": "On the authority of Ibn Abbas (may Allah be pleased with him), that the Messenger of Allah (peace and blessings of Allah be upon him) said: Verily Allah has pardoned [or been lenient with] for me my ummah: their mistakes, their forgetfulness, and that which they have been forced to do under duress. A hasan hadeeth related by Ibn Majah, and al-Bayhaqee and others",
+   "it": "Allah ha perdonato alla mia comunità l’errore, la dimenticanza e ciò a cui è stata costretta.",
+   "ar": "عَنْ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ: \"إنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ\". حَدِيثٌ حَسَنٌ، رَوَاهُ ابْنُ مَاجَهْ [رقم:2045]، وَالْبَيْهَقِيّ [\"السنن]"
+  },
+  {
+   "t": [
+    "Live as a traveller",
+    "Vivi come un viaggiatore",
+    "كن في الدنيا كأنك غريب"
+   ],
+   "en": "On the authority of Abdullah ibn Umar (may Allah be pleased with him), who said: The Messenger of Allah (peace and blessings of Allah be upon him) took me by the shoulder and said, “Be in this world as though you were a stranger or a wayfarer.” And Ibn Umar (may Allah be pleased with him) used to say, “In the evening do not expect [to live until] the morning, and in the morning do not expect [to live until] the evening. Take [advantage of] your health before times of sickness, and [take advantage of] your life before your death.” [Al-Bukhari]",
+   "it": "Il Messaggero di Allah ﷺ mi prese per la spalla e disse: “Sii in questo mondo come uno straniero o un viaggiatore di passaggio”. Ibn Umar diceva: “Alla sera non aspettarti il mattino, e al mattino non aspettarti la sera. Prendi dalla tua salute per la tua malattia e dalla tua vita per la tua morte”.",
+   "ar": "عَنْ ابْن عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: أَخَذَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِمَنْكِبِي، وَقَالَ: كُنْ فِي الدُّنْيَا كَأَنَّك غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ. وَكَانَ ابْنُ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا يَقُولُ: إذَا أَمْسَيْتَ فَلَا تَنْتَظِرْ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلَا تَنْتَظِرْ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِك لِمَرَضِك، وَمِنْ حَيَاتِك لِمَوْتِك. [رَوَاهُ الْبُخَارِيُّ]"
+  },
+  {
+   "t": [
+    "Desires that follow guidance",
+    "Desideri che seguono la guida",
+    "اتباع ما جاء به النبي"
+   ],
+   "en": "On the authority of Abu Muhammad Abdullah bin ’Amr bin al-’Aas (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “None of you [truly] believes until his desires are subservient to that which I have brought.” [Imam an-Nawawi says:] We have related it in Kitab al-Hujjah with a saheeh chain of narrators",
+   "it": "Nessuno di voi crede davvero finché i suoi desideri non seguono ciò che ho portato.",
+   "ar": "عَنْ أَبِي مُحَمَّدٍ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ رَضِيَ اللَّهُ عَنْهُمَا، قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \"لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَبَعًا لِمَا جِئْتُ بِهِ\". حَدِيثٌ حَسَنٌ صَحِيحٌ، رَوَيْنَاهُ فِي كِتَابِ \"الْحُجَّةِ\" بِإِسْنَادٍ صَحِيحٍ"
+  },
+  {
+   "t": [
+    "The breadth of forgiveness",
+    "L’ampiezza del perdono",
+    "سعة المغفرة"
+   ],
+   "en": "On the authority of Anas (may Allah be pleased with him) who said: I heard the Messenger of Allah (peace and blessings of Allah be upon him) say, “Allah the Almighty has said: ‘O Son of Adam, as long as you invoke Me and ask of Me, I shall forgive you for what you have done, and I shall not mind. O Son of Adam, were your sins to reach the clouds of the sky and you then asked forgiveness from Me, I would forgive you. O Son of Adam, were you to come to Me with sins nearly as great as the Earth, and were you then to face Me, ascribing no partner to Me, I would bring you forgiveness nearly as great as it [too].’ ” It was related by at-Tirmidhi, who said that it was a hasan hadeeth",
+   "it": "Allah dice: “Figlio di Adamo, finché Mi invochi e speri in Me, ti perdono ciò che hai fatto, e non Me ne curo. Figlio di Adamo, se i tuoi peccati arrivassero alle nuvole del cielo e poi Mi chiedessi perdono, ti perdonerei. Figlio di Adamo, se venissi a Me con peccati grandi quasi quanto la terra e Mi incontrassi senza associarMi nulla, verrei a te con un perdono altrettanto grande”.",
+   "ar": "عَنْ أَنَسِ بْنِ مَالِكٍ رَضِيَ اللهُ عَنْهُ قَالَ: سَمِعْت رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: قَالَ اللَّهُ تَعَالَى: يَا ابْنَ آدَمَ! إِنَّكَ مَا دَعَوْتنِي وَرَجَوْتنِي غَفَرْتُ لَك عَلَى مَا كَانَ مِنْك وَلَا أُبَالِي، يَا ابْنَ آدَمَ! لَوْ بَلَغَتْ ذُنُوبُك عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتنِي غَفَرْتُ لَك، يَا ابْنَ آدَمَ! إنَّك لَوْ أتَيْتنِي بِقُرَابِ الْأَرْضِ خَطَايَا ثُمَّ لَقِيتنِي لَا تُشْرِكُ بِي شَيْئًا لَأَتَيْتُك بِقُرَابِهَا مَغْفِرَةً. رَوَاهُ التِّرْمِذِيُّ [رقم:3540]، وَقَالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ"
+  }
+ ]
+}

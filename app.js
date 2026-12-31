@@ -52,7 +52,7 @@ function left(ms){const m=Math.max(0,Math.ceil(ms/6e4)),h=Math.floor(m/60),f=(v,
 // ---------- data files ----------
 const got={},data=n=>got[n]??=fetch(`data/${n}.json`).then(r=>{if(!r.ok)throw Error(n);return r.json()}).catch(e=>{delete got[n];throw e});
 const ic=(p,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`;
-const I={today:'M4 21V12a8 8 0 0 1 16 0v9M2 21h20M12 4V2M9 21v-5a3 3 0 0 1 6 0v5',quran:'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',dhikr:'M12 3a7 7 0 1 0 .1 0M12 17v5M9 22h6',qibla:'M12 2a10 10 0 1 0 .1 0M15.500 8.500l-2 5-5 2 2-5z',options:'M4 7h9M19 7h1M4 17h1M11 17h9M16 4v6M8 14v6',tick:'M5 12l5 5 9-10',mark:'M6 3h12v18l-6-5-6 5z',back:'M15 5l-7 7 7 7',fwd:'M9 5l7 7-7 7'};
+const I={today:'M4 21V12a8 8 0 0 1 16 0v9M2 21h20M12 4V2M9 21v-5a3 3 0 0 1 6 0v5',quran:'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',library:'M4 4h4v16H4zM8 4h4v16H8zM13.500 5l4-1 3.500 15-4 1z',dhikr:'M12 3a7 7 0 1 0 .1 0M12 17v5M9 22h6',qibla:'M12 2a10 10 0 1 0 .1 0M15.500 8.500l-2 5-5 2 2-5z',options:'M4 7h9M19 7h1M4 17h1M11 17h9M16 4v6M8 14v6',tick:'M5 12l5 5 9-10',mark:'M6 3h12v18l-6-5-6 5z',back:'M15 5l-7 7 7 7',fwd:'M9 5l7 7-7 7'};
 function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),3500)}
 
 // ---------- the sky over the town ----------
@@ -152,6 +152,32 @@ async function surah(){
  spy=new IntersectionObserver(es=>{const f=es.filter(e=>e.isIntersecting).map(e=>+e.target.dataset.a);if(f.length){S.last=[s,Math.min(...f)];save()}},{rootMargin:'-15% 0px -70%'});
  document.querySelectorAll('.ayat li').forEach(e=>spy.observe(e))}
 
+// ---------- library: lessons and the 40 hadith, all from data/library.json ----------
+let libq='',item=null;
+const li=()=>LANGS.indexOf(S.lang),src=s=>`<p class="note" style="margin-top:28px">${t(s)}</p>`;
+const hadLink=(n,h)=>`<a href="#hadith-${n}"><span class="star">${num(n)}</span><span><b>${esc(h.t[li()])}</b></span></a>`;
+async function library(){
+ const D=await data('library');if(route()!=='library')return;
+ main.innerHTML=`<section class="wrap"><div class="top"><div><h1>${t('library')}</h1><p>${t('libIntro')}</p></div></div><input type="search" id="lfind" value="${esc(libq)}" placeholder="${t('findL')}" aria-label="${t('findL')}" autocomplete="off"><div id="shelf"></div>${src('libNote')}</section>`;
+ const words=s=>' '+strip(s).replace(/[^a-z0-9\u0621-\u064a]+/g,' ');
+ const draw=()=>{const p=words(libq).trim().split(' ').filter(Boolean).map(w=>/^[a-z0-9]/.test(w)?' '+w:w.replace(/^ال(?=..)/,'')),L=S.lang,has=s=>{const w=words(s);return p.every(x=>w.includes(x))},f=D.topics.filter(x=>has(x.t[li()]+' '+x[L].join(' '))),h=D.hadith.map((x,i)=>[i+1,x]).filter(([n,x])=>has(x.t[li()]+' '+x[L]));
+  $('#shelf').innerHTML=D.groups.map(g=>{const m=f.filter(x=>x.g===g.id);return m.length?`<h2>${esc(g.t[li()])}</h2><div class="shelf">${m.map(x=>`<a href="#topic-${x.id}">${esc(x.t[li()])}${ic(I.fwd,'flip')}</a>`).join('')}</div>`:''}).join('')+(h.length?`<h2>${t('forty')}</h2><p>${t('fortyIntro')}</p><div class="had">${h.map(([n,x])=>hadLink(n,x)).join('')}</div>`:'')||`<p style="margin-top:20px">${t('none')}</p>`};
+ let h;$('#lfind').oninput=e=>{libq=e.target.value;clearTimeout(h);h=setTimeout(draw,150)};draw()}
+const head=(title,sub)=>`<div id="read"><div class="wrap"><div class="row"><a href="#library">${ic(I.back,'flip')}${t('library')}</a></div><h1>${esc(title)}</h1><p>${esc(sub)}</p></div></div>`;
+const step=(b,f)=>`<div class="row" style="justify-content:space-between;margin-top:28px">${b?`<a class="btn" href="#${b[0]}">${ic(I.back,'flip')}${esc(b[1])}</a>`:'<span></span>'}${f?`<a class="btn main" href="#${f[0]}">${esc(f[1])}${ic(I.fwd,'flip')}</a>`:''}</div>`;
+async function topic(){
+ const id=item,[D,Q,T,L]=await Promise.all(['library','quran-ar',trFile(),'surahs'].map(data));if(route()!=='topic'||id!==item)return;
+ const i=D.topics.findIndex(x=>x.id===id),x=D.topics[i];if(!x){location.replace('#library');return}
+ const at=j=>D.topics[j]&&['topic-'+D.topics[j].id,D.topics[j].t[li()]];let out='',list=false;
+ for(const s of x[S.lang]){const b=s.startsWith('- ');if(b!==list){out+=b?'<ul>':'</ul>';list=b}out+=b?`<li>${esc(s.slice(2))}</li>`:`<p>${esc(s)}</p>`}if(list)out+='</ul>';
+ main.innerHTML=head(x.t[li()],D.groups.find(g=>g.id===x.g).t[li()])+`<section class="wrap ayat"><div class="lesson">${out}</div>
+ <h2>${t('inQuran')}</h2><ol>${x.v.map(r=>{const[s,a]=r.split(':');return`<li><p class="q" lang="ar">${esc(Q[s-1][a-1])}</p>${S.lang==='ar'?'':`<p class="tr">${esc(T[s-1][a-1])}</p>`}<a class="ref" ${go(s,a)}>${esc(L[s-1][S.lang==='ar'?0:1])} ${num(s)}:${num(a)}</a></li>`}).join('')}</ol>
+ ${x.h.length?`<h2 style="margin-top:32px">${t('inHadith')}</h2><div class="had">${x.h.map(n=>hadLink(n,D.hadith[n-1])).join('')}</div>`:''}${src('libNote')}${step(at(i-1),at(i+1))}</section>`;scrollTo(0,0)}
+async function hadith(){
+ const n=item,D=await data('library');if(route()!=='hadith'||n!==item)return;const x=D.hadith[n-1];if(!x){location.replace('#library');return}
+ const at=j=>D.hadith[j-1]&&['hadith-'+j,t('hadN',{n:num(j)})];
+ main.innerHTML=head(x.t[li()],t('hadN',{n:num(n)})+', '+t('forty'))+`<section class="wrap ayat"><p class="q hadq" lang="ar">${esc(x.ar)}</p>${S.lang==='ar'?'':`<p class="tr">${esc(x[S.lang])}</p>`}${n===8||n===14?src('hadLaw'):''}${src('hadNote')}${step(at(n-1),at(n+1))}</section>`;scrollTo(0,0)}
+
 // ---------- dhikr ----------
 let set='tasbih';
 const PH=[['سُبْحَانَ اللَّهِ','Subhan Allah'],['الْحَمْدُ لِلَّهِ','Al-hamdu lillah'],['اللَّهُ أَكْبَرُ','Allahu akbar'],['لَا إِلَٰهَ إِلَّا اللَّهُ','La ilaha illa Allah'],['أَسْتَغْفِرُ اللَّهَ','Astaghfiru Allah'],['سُبْحَانَ اللَّهِ وَبِحَمْدِهِ','Subhan Allahi wa bihamdih'],['اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ','Allahumma salli wa sallim ‘ala nabiyyina Muhammad']];
@@ -225,11 +251,11 @@ function locate(){const no=()=>toast(t('noLoc'));if(!navigator.geolocation)retur
   pick([best<.2?near[0]:'',near[1],+a.toFixed(3),+b.toFixed(3),Intl.DateTimeFormat().resolvedOptions().timeZone])},no,{timeout:12000,maximumAge:6e5})}
 
 // ---------- routes and clicks ----------
-const VIEWS={today,quran,surah,dhikr,qibla,options};
-const route=()=>{const h=location.hash.slice(1);return/^surah-\d/.test(h)?'surah':VIEWS[h]?h:'today'};
+const VIEWS={today,quran,surah,library,topic,hadith,dhikr,qibla,options};
+const route=()=>{const h=location.hash.slice(1);return/^surah-\d/.test(h)?'surah':/^topic-./.test(h)?'topic':/^hadith-\d/.test(h)?'hadith':VIEWS[h]?h:'today'};
 function chrome(){const r=document.documentElement;r.lang=S.lang;r.dir=S.lang==='ar'?'rtl':'ltr';r.dataset.size=S.size;
- const cur=route()==='surah'?'quran':route();document.title=t('app');$('#nav').innerHTML=`<b>${t('app')}</b>`+['today','quran','dhikr','qibla','options'].map(k=>`<a href="#${k}" ${k===cur?'aria-current="page"':''}>${ic(I[k])}${t(k)}</a>`).join('')}
-async function render(){spy?.disconnect();stopC?.();chrome();const r=route();if(r==='surah'){const[,s,a]=location.hash.match(/surah-(\d+)-?(\d*)/);sur=Math.min(114,Math.max(1,+s));ayah=+a||null}
+ const cur={surah:'quran',topic:'library',hadith:'library'}[route()]||route();document.title=t('app');$('#nav').innerHTML=`<b>${t('app')}</b>`+['today','quran','library','dhikr','qibla','options'].map(k=>`<a href="#${k}" ${k===cur?'aria-current="page"':''}>${ic(I[k])}${t(k)}</a>`).join('')}
+async function render(){spy?.disconnect();stopC?.();chrome();const r=route();if(r==='topic')item=location.hash.slice(7);if(r==='hadith')item=parseInt(location.hash.slice(8));if(r==='surah'){const[,s,a]=location.hash.match(/surah-(\d+)-?(\d*)/);sur=Math.min(114,Math.max(1,+s));ayah=+a||null}
  try{await VIEWS[r]()}catch(e){console.error(e);if(route()===r)main.innerHTML=`<section class="wrap wait"><p>${t('loadFail')}</p><button class="btn main" data-act="retry" style="margin-top:16px">${t('retry')}</button></section>`}}
 addEventListener('hashchange',()=>{scrollTo(0,0);render()});
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-act],[data-day],[data-tick],[data-mon],[data-hop],[data-mark],[data-set],[data-cnt],[data-target],[data-opt],[data-step]');if(!b)return;const d=b.dataset;
